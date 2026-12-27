@@ -62,19 +62,19 @@
 <div id="post">
   <p>I recently started playing to Raspberry Pi. Along with other questions I wanted to try talking to RPi via a serial cable. The <a href="http://elinux.org/Rpi_Low-level_peripherals">documentation about RPi peripherals</a> says that at reset only pins GPIO 14 &amp; 15 (TxD, RxD) are assigned to the alternate function UART. So, it should work out of the box.</p>
 
-<p>I decided to buy <a href="https://www.olimex.com/dev/usb-serial-cable.html">Olimex USB To Serial Cable</a>. It was available on eBay as <a href="http://www.ebay.co.uk/itm/Olimex-USB-SERIAL-CABLE-Olinuxino-console-cable-alternative-to-Raspberry-Pi-/280917749304?pt=UK_BOI_Electrical_Components_Supplies_ET&amp;hash=item416800ae38">Olimex USB-SERIAL-CABLE Olinuxino console cable alternative to Raspberry Pi</a>.</p>
+<p>I decided to buy <a href="https://web.archive.org/web/20120623043438/https://www.olimex.com/dev/usb-serial-cable.html">Olimex USB To Serial Cable</a>. It was available on eBay as <a href="http://www.ebay.co.uk/itm/Olimex-USB-SERIAL-CABLE-Olinuxino-console-cable-alternative-to-Raspberry-Pi-/280917749304?pt=UK_BOI_Electrical_Components_Supplies_ET&amp;hash=item416800ae38">Olimex USB-SERIAL-CABLE Olinuxino console cable alternative to Raspberry Pi</a>.</p>
 
 <p>This cable provides 3.3V output levels which are strongly recommended for RPi (not 5V), and its 3 wires with female plugs can be directly connected to the RPi GPIO P1 header.</p>
 
 <p><img src="/images/blog/olimex-cable/olimex-usb-serial-cable-olinuxino-console-cable.png" alt="" /></p>
 
-<p>Unfortunately, at a time of this writing, there were no drivers for Mac OSX available on the <a href="https://www.olimex.com/dev/usb-serial-cable.html">official website</a>, and OSX Lion (10.7.4) didn&rsquo;t recognize this device. It was an unpleasant surprise because before I saw that Lion perfectly recognized other USB-RS232 hardware based on different chipsets (Microchip, for example).</p>
+<p>Unfortunately, at a time of this writing, there were no drivers for Mac OSX available on the <a href="https://web.archive.org/web/20120623043438/https://www.olimex.com/dev/usb-serial-cable.html">official website</a>, and OSX Lion (10.7.4) didn&rsquo;t recognize this device. It was an unpleasant surprise because before I saw that Lion perfectly recognized other USB-RS232 hardware based on different chipsets (Microchip, for example).</p>
 
 <p>I checked the Product ID and Manufacturer on the Olimex cable. When the cable is connected, click on &ldquo;About This Mac &gt; More Info… &gt; System Report… &gt; USB&rdquo;.</p>
 
 <p><img src="/images/blog/olimex-cable/pl2303-serial-usb-on-lion.png" alt="" /></p>
 
-<p>Googling for a Prolific driver for Mac brought me to a great blog post, called &ldquo;<a href="http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html">PL2303 Serial-USB on OSX Lion</a>&rdquo;. Following the instructions I installed the driver and connected to Raspberry Pi.</p>
+<p>Googling for a Prolific driver for Mac brought me to a great blog post, called &ldquo;<a href="https://web.archive.org/web/20120629204132/http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html">PL2303 Serial-USB on OSX Lion</a>&rdquo;. Following the instructions I installed the driver and connected to Raspberry Pi.</p>
 
 <p>In short I did the following:</p>
 

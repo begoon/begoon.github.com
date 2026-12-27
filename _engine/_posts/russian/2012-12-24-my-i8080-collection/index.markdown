@@ -13,7 +13,7 @@
 экземпляров реальных i8080, желательно, от разных производителей, а не
 только Intel, и протестировать их в программе [8080 CPU Exerciser][].
 
-[8080 CPU Exerciser]: http://www.idb.me.uk/sunhillow/8080.html
+[8080 CPU Exerciser]: https://web.archive.org/web/20121009065250/http://www.idb.me.uk/sunhillow/8080.html
 
 На данный момент я собрал 20 чипов (Intel, AMD, National Semiconductor, NEC, 
 Samsung, Texas Instruments, и также в произведенных Советском Союзе и

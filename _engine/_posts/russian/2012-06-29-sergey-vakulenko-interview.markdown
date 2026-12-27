@@ -15,7 +15,7 @@ categories:
 странице][homepage]. Недавно Сергей переехал в США и работает в MIPS. 
 У нас есть шанс побеседовать с Сергеем.
 
-[homepage]: http://vak.ru/doku.php/proj
+[homepage]: https://web.archive.org/web/20090310183109/http://vak.ru/doku.php/proj
 
 - - -
 

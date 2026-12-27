@@ -21,4 +21,4 @@ P.S. By the way, I thought I know C much better than C++, just because the langu
 
 Agreed, the Brainbench is only a test, in many respects far from reality, but nevertheless allowing to expand the scope of self-understanding.
 
-[Brainbench C test]: http://www.brainbench.com/xml/bb/common/testcenter/taketest.xml?testId=52
+[Brainbench C test]: https://web.archive.org/web/20120124195756/http://www.brainbench.com/xml/bb/common/testcenter/taketest.xml?testId=52

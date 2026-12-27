@@ -111,7 +111,7 @@ std::cout << script.get_variable<lua::string_arg_t>("a").value();
 
 Пока я проверял только в Студии 2008. [Тестовый проект][] включает в себя библиотеку, [lua 5.1.4][], Google Test 1.3.0 и несколько тестов, чтобы почувствовать вкус библиотеки. Все в одном флаконе.
 
-[Тестовый проект]: http://luascript.googlecode.com/files/luascript-0.0.1.zip
+[Тестовый проект]: https://web.archive.org/web/20121008201817/http://luascript.googlecode.com/files/luascript-0.0.1.zip
 [lua 5.1.4]: http://www.lua.org/ftp/lua-5.1.4.tar.gz
 
 Те, у кого есть [SCons][], могут собрать, набрав `scons -Q`. У кого нет, могут запустить скрипт `compile-vs2008.cmd`. Собранный runner для тестов `luascript_unittest_vs2008.exe` должен работать без ошибок. Посмотрев сами тесты в файле `luascript_unittest.cpp` можно в целом понять, как работать с библиотекой. Документация, конечно, будет, но пока так.
@@ -138,5 +138,5 @@ std::cout << script.get_variable<lua::string_arg_t>("a").value();
 * [Хостинг на Google Code: SerialCom][]
 * [Стандарт кодирования для С++ от Google][Google C++ Coding Standard]
 
-[Google C++ Coding Standard]: http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
+[Google C++ Coding Standard]: https://google.github.io/styleguide/cppguide.html
 [Хостинг на Google Code: SerialCom]: /blog/russian/2009/06/07/googlecode-hosting-serialcom/

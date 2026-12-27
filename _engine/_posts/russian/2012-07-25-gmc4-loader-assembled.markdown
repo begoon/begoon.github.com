@@ -18,7 +18,7 @@ categories:
 
 Это [USB Bit Whacker][]. Сборка на PIC18, которая со своей стандартной прошивкой позволяет управлять пачкой входов и выходов через простейший ["птичий" язык][UBW FW 1.49], команды которого подаются через виртуальный последовательный порт.
 
-[USB Bit Whacker]: http://www.sparkfun.com/products/762
+[USB Bit Whacker]: https://web.archive.org/web/20120622234733/http://www.sparkfun.com/products/762
 [UBW FW 1.49]: http://schmalzhaus.com/UBW/Doc/FirmwareDDocumentation_v149.html
 
 Схема.

@@ -28,7 +28,7 @@ categories:
 
 Я обычно работаю так: есть закладка в браузере, которая открывает локальный файл с TiddlyWiki. А так как браузера практически всегда открыт - запуск занимает мгновения. Так как этот Wiki, то доступны все удобства [Wiki-разметки][TiddlyWiki markup] и взаимных ссылок (кстати, сам сайт [www.tiddlywiki.com][TiddlyWiki] построен на TiddlyWiki). Создание новой заметки (tiddler'а) происходит мгновенно. Для навигации можно сделать удобное меню слева, но просто пользуюсь поиском. Когда данных много - это единственный способ что-то найти.
 
-[TiddlyWiki markup]: http://tiddlywiki.org/wiki/TiddlyWiki_Markup
+[TiddlyWiki markup]: https://web.archive.org/web/20091212063338/http://tiddlywiki.org/wiki/TiddlyWiki_Markup
 
 Что лично мне нравится TiddlyWiki-подходе в целом:
 

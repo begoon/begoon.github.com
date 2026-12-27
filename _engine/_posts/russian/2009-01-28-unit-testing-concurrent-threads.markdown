@@ -205,7 +205,7 @@ TEST(ThreadTest, RunningInParallel) {
 
 [CppUnit]: http://cppunit.sourceforge.net/
 [Google Test Framework]: http://code.google.com/p/googletest/
-[GoogleTest 1.2.1]: http://googletest.googlecode.com/files/gtest-1.2.1.tar.gz
+[GoogleTest 1.2.1]: https://github.com/google/googletest/releases/tag/release-1.2.1
 [GoogleTest 1.2.1 amalgamation]: /downloads/gtest-amalgamation-1.2.1.zip
 
 Полный вариант исходника `thread_unittest.cpp`:

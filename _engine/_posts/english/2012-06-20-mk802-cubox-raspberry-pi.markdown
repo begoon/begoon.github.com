@@ -23,7 +23,7 @@ MK802 (aka Mini Android 4.0)
 
 This is a device I have bought. It costs 70$ + delivery. There is another, more modern 1GB model already available on the [official website][Miniand homepage]. Mine has 512MB only.
 
-[Miniand homepage]: https://www.miniand.com
+[Miniand homepage]: https://web.archive.org/web/20121015154705/https://www.miniand.com
 
 My photos:
 
@@ -87,10 +87,9 @@ Finally, yet another proper website. Unfortunately, JSLinux wasn't able to boot 
 
 Built-in Android doesn't require a flash card. If to prepare a card with another Linux, MK802 will boot from it. I have tried images of Ubuntu 12.04 and Lubuntu from the official website. Alas, it worked very slow and unresponsive. MK802 does require a proper distro optimized specifically for this platform.
 
-On the [official forum][] there are more photos of MK802. Also there are [disassembly slides][] of a slightly different model.
+On the [official forum][] there are more photos of MK802. Also there are disassembly slides of a slightly different model.
 
-[official forum]: https://www.miniand.com/forums/forums/2/topics/1
-[disassembly slides]: https://www.miniand.com/forums/forums/2/topics/19
+[official forum]: https://web.archive.org/web/20121102055421/https://www.miniand.com/forums/forums/2/topics/1
 
 Conclusion: It is not quite clear who is the audience of this device. Even Maximite allows to play with hardware, but here... Maybe running [XBMC][] as a media center might have at least little sense.
 

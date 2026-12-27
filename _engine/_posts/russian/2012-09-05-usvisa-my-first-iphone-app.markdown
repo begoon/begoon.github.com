@@ -34,7 +34,7 @@ Disclaimer 2
 
 За последний год я несколько раз вынужден был подавать на американскую визу в посольстве в Лондоне. Каждый раз мне говорили, что конкретно в моем случае требуется «administrative processing». Документы то у тебя принимают, но потом вместо визы дают номерок (batch number) и говорят периодически заглядывать на их сайт, где есть PDF-ка, в которой по данному номеру следует искать указания, что делать дальше (досылать еще документы, посылать паспорт и т.д.). Нажимаешь на [ссылку][US embassy PDF], открывается файл, жмешь CTRL-F, вводишь номер (batch number) и вперед.
 
-[US embassy PDF]: http://photos.state.gov/libraries/unitedkingdom/164203/cons-visa/admin_processing_dates.pdf
+[US embassy PDF]: https://web.archive.org/web/20121018145150/http://photos.state.gov/libraries/unitedkingdom/164203/cons-visa/admin_processing_dates.pdf
 
 Возникла идея автоматизации -- сделать приложение для айфона, в которое может вбить номер заявки один раз, и затем одним нажатием на кнопку получать статус обработки визы. Приложение должно уметь скачивать PDF файл, парсить его и вычленять данные по заявке.
 
@@ -63,17 +63,17 @@ Disclaimer 2
 
 **Предупреждение**: *Ссылки снизу содержат мой личный номер партнерской программы с Амазоном. От возможных покупок, совершенных после перехода по этим ссылкам, я могу получить небольшой процент. Если вас это не устраивает, пожалуйста, не нажимайте на ссылки, или вручную «почистите» URL через cut-paste. Спасибо за понимание.*
 
-1\. <a href="https://www.amazon.co.uk/dp/B007OWBAB0">iOS Programming: The Big Nerd Ranch Guide, 3/e (Big Nerd Ranch Guides)</a>
+1\. iOS Programming: The Big Nerd Ranch Guide, 3/e (Big Nerd Ranch Guides)
 
-<a href="https://www.amazon.co.uk/dp/B007OWBAB0"><img border="0" src="/images/covers/amazon/B007OWBAB0.jpg" alt=""></a>
+<img border="0" src="/images/covers/amazon/B007OWBAB0.jpg" alt="">
 
 2\. <a href="https://www.amazon.co.uk/dp/0321706285">Objective-C Programming: The Big Nerd Ranch Guide (Big Nerd Ranch Guides)</a>
 
 <a href="https://www.amazon.co.uk/dp/0321706285"><img border="0" src="/images/covers/amazon/0321706285.jpg" alt=""></a>
 
-3\. <a href="https://www.amazon.co.uk/dp/B006GFZ288">Programming in Objective-C (4th Edition) (Developer's Library)</a>
+3\. Programming in Objective-C (4th Edition) (Developer's Library)
 
-<a href="https://www.amazon.co.uk/dp/B006GFZ288"><img border="0" src="/images/covers/amazon/B006GFZ288.jpg" alt=""></a>
+<img border="0" src="/images/covers/amazon/B006GFZ288.jpg" alt="">
 
 А еще есть один волшебный бесплатный документ --  «[From C++ to Objective-C][]».
 
@@ -128,7 +128,7 @@ Objective-C и Cocoa используют активно несколько ша
 Как уже было сказано, файл, содержащий информацию из посольства, в формате PDF. Описание этого формата доступно на [сайте Adobe][PDF manuals are available online]. Я использовал документ «[PDF Reference third edition, Version 1.4][]».
 
 [PDF manuals are available online]: http://www.adobe.com/devnet/pdf/pdf_reference_archive.html
-[PDF Reference third edition, Version 1.4]: http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/pdf_reference_archives/PDFReference.pdf
+[PDF Reference third edition, Version 1.4]: https://web.archive.org/web/20121013232344/http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/pdf_reference_archives/PDFReference.pdf
 
 Разбор PDF у меня реализован весьма кондово. Так как данные приходят порциями, то мы будем анализировать документ по частям, последовательно. Каждую новую порцию данных добавляем в буфер и пытаемся в нем разобрать формат PDF. Сначала ищем фрагменты, обрамленные в маркеры `stream` и `endstream`. Содержимое каждого такого блока «разжимаем» через `zlib/inflate`. После это уже чистый текст, и мы в нем ищем наш batch number, конечно, с учетом языка разметки PDF. Если номер обнаружен, то печатаем его и переходим к следующему блоку. 
 

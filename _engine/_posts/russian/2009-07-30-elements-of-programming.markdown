@@ -31,7 +31,7 @@ categories:
 Одни из мои любимых - [Notes for the Programming course at Adobe][] и [Science of C++ Programming][].
 
 [Notes for the Programming course at Adobe]: http://www.stepanovpapers.com/notes.pdf
-[Science of C++ Programming]: http://www.stepanovpapers.com/Stepanov-Science_of_C++_Programming-1993.pdf
+[Science of C++ Programming]: https://web.archive.org/web/20090807024846/http://www.stepanovpapers.com/Stepanov-Science_of_C++_Programming-1993.pdf
 
 Например, ставший классикой, его пример на тему итераторов:
 

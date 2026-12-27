@@ -11,7 +11,7 @@ categories:
 ---
 Бывает, придешь куда-то, а там только ethernet, например, в гостинице. А хочется и телефон, и планшет интернетом покормить. Купил я как-то вот такого зверя:
 
-<a href="https://www.amazon.co.uk/dp/B004YNK9O6">Palm-Size Portable Mini Travel 2 in 1 Wireless N 802.11n/g WLAN Network Router / Client Adapter</a>
+Palm-Size Portable Mini Travel 2 in 1 Wireless N 802.11n/g WLAN Network Router / Client Adapter
 
 
 

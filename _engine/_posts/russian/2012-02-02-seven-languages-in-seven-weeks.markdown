@@ -11,7 +11,7 @@ categories:
 ---
 Закончил ускоренное чтение по диагонали книги "[Seven languages in seven weeks][]", автор Bruce Tate.
 
-[Seven languages in seven weeks]: http://pragprog.com/book/btlang/seven-languages-in-seven-weeks
+[Seven languages in seven weeks]: https://pragprog.com/titles/btlang/
 
 {% img /images/covers/english/7-languages-in-7-weeks-cover.jpg %}
 
@@ -33,7 +33,7 @@ categories:
 
 Про Ruby ничего особенно из книги не вынес, так как вдумчиво читал "[Programming Ruby 1.9][]", после чего подсел на этот язык. Ruby - фантастический скриптовой язык. Каждый раз, когда пишу на нем, испытываю удовольствие примерно такое, когда я после Perl'а попробовал в первый раз PHP.
 
-[Programming Ruby 1.9]: http://pragprog.com/book/ruby3/programming-ruby-1-9
+[Programming Ruby 1.9]: https://web.archive.org/web/20120126024907/http://pragprog.com/book/ruby3/programming-ruby-1-9
 
 Автор языка сказал в интервью, что, создавая бы язык заново сегодня, он бы хотел для многопоточности вместо традиционных потоков сделать модель [actor][].
 

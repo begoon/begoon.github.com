@@ -14,7 +14,7 @@ Simply wanted to share current interests.
 
 Everyday work (design, planning, coding and reviews): C and C++. C++ 0x11 goes at full speed and it is worth to catch up. [ACCU 2012][] is almost fully dedicated to the new C++.
 
-[ACCU 2012]: http://accu.org/index.php/conferences/accu_conference_2012/accu2012_schedule
+[ACCU 2012]: https://web.archive.org/web/20120110060245/http://accu.org/index.php/conferences/accu_conference_2012/accu2012_schedule
 
 For fun:
 

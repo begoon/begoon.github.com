@@ -93,7 +93,7 @@
 "[Pocket Mini Computer][]". Это мини-компьютер на базе Пропеллера (P8X32A), 
 использующий evaluation board "P8X32A QuickStart" как основу.
 
-[Pocket Mini Computer]: http://propellerpowered.wikispaces.com/Pocket+Mini+Computer
+[Pocket Mini Computer]: https://web.archive.org/web/20121205135706/http://propellerpowered.wikispaces.com/Pocket+Mini+Computer
 
 ![](P8X32A-quick-start.jpg)
 

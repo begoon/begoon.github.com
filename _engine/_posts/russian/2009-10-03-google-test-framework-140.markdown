@@ -14,7 +14,7 @@ categories:
 Вчера гугловцы анонсировали новую версию моей любимой библиотеки тестирования [Google C++ Testing Framework][] - [1.4.0][GoogleTest 1.4.0].
 
 [Google C++ Testing Framework]: http://code.google.com/p/googletest
-[GoogleTest 1.4.0]: http://googletest.googlecode.com/files/gtest-1.4.0.zip
+[GoogleTest 1.4.0]: https://github.com/google/googletest/releases/tag/release-1.4.0
 
 Одна из главных новых возможностей - это [event listener API][]. А попросту говоря, возможность полностью контролировать процесс печати результатов тестирования. Это позволяет формировать отчеты по тестированию в нужном формате без изменения кода библиотеки.
 
@@ -180,7 +180,7 @@ class EmptyTestEventListener : public TestEventListener {
 Что приятно, теперь формат XML файлов, генерируемых при использовании ключа `--gtest_output`, полностью совместим с форматом [JUnit][]. Это значит, что, например, система автоматической сборки, тестирования и интеграции [Hudson][] теперь понимает отчеты Google Test без дополнительный конвертации.
 
 [JUnit]: http://junit.sourceforge.net/
-[Hudson]: https://hudson.dev.java.net/
+[Hudson]: https://web.archive.org/web/20070611103432/https://hudson.dev.java.net/
 
 Также теперь при работе в Visual Studio сообщения о сбойных тестах выводятся прямо в окно "Output", что позволяет, кликая на них, сразу находить строки, где сбоят тесты. Здорово, что данная фича [основана на моем коде][Мой патч для Visual Studio].
 

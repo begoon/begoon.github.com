@@ -14,7 +14,7 @@ categories:
 
 Каждодневная работа (проектирование, планирование, кодирование и ревью): C и С++. Тут C++ 0x11 полным ходом, и надо подтягиваться. [ACCU 2012][] в этом году посвящен в основном новому C++.
 
-[ACCU 2012]: http://accu.org/index.php/conferences/accu_conference_2012/accu2012_schedule
+[ACCU 2012]: https://web.archive.org/web/20120110060245/http://accu.org/index.php/conferences/accu_conference_2012/accu2012_schedule
 
 Для души:
 

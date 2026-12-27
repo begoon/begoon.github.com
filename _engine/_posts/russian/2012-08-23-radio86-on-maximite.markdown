@@ -16,7 +16,7 @@ categories:
 
 [Эмулятор под DOS]: /projects/radio86/emulator/dos/
 [Эмулятор под Windows]: /projects/radio86/emulator/windows/
-[Эмулятор на JavaScript]: http://radio86.googlecode.com/hg/online/radio86.html
+[Эмулятор на JavaScript]: https://rk86.ru/
 
 Но мы возвращаемся к истокам, к железу. Итак, четвертая реинкарнация Радио-86РК в новом, на этот раз железом теле. Увы, для "пощупать" надо иметь это железо, поэтому для демонстрации ничего не оставалось, как только записать видео.
 

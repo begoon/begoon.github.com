@@ -12,8 +12,8 @@ categories:
 ---
 Довелось мне в этом году посетить [ACCU 2012][]. Практически все в этом году было про С++ 2011. Одна из презентаций, которые я посетил, была "C++11 concurrency tutorial" от [Антони Вильямса][Anthony Williams], не больше не меньше, мейнтейнера boost::thread.
 
-[ACCU 2012]: http://accu.org/index.php/conferences/accu_conference_2012
-[Anthony Williams]: http://www.boost.org/users/people/anthony_williams.html
+[ACCU 2012]: https://web.archive.org/web/20120420160941/http://accu.org/index.php/conferences/accu_conference_2012
+[Anthony Williams]: https://web.archive.org/web/20120515094553/http://www.boost.org/users/people/anthony_williams.html
 
 Его презентация [доступна][C++11 concurrency tutorial slides] с [примерами][C++11 concurrency tutorial samples].
 

@@ -12,8 +12,8 @@ categories:
 ---
 I managed to attend [ACCU 2012][] this year. It was almost all about C++ 2011. One of the presentations I have attended was "C++11 concurrency tutorial" from [Anthony Williams][]. He is, no more no less, the maintainer of boost::thread.
 
-[ACCU 2012]: http://accu.org/index.php/conferences/accu_conference_2012
-[Anthony Williams]: http://www.boost.org/users/people/anthony_williams.html
+[ACCU 2012]: https://web.archive.org/web/20120420160941/http://accu.org/index.php/conferences/accu_conference_2012
+[Anthony Williams]: https://web.archive.org/web/20120515094553/http://www.boost.org/users/people/anthony_williams.html
 
 His presentation is [available][C++11 concurrency tutorial slides] with [examples][C++11 concurrency tutorial samples].
 

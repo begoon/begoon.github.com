@@ -78,7 +78,7 @@
 
 <p>Вчера <a href="http://habrahabr.ru/blogs/google_chrome/119815/">прочитал на Харбе</a> (кстати, отличная статья), что в С++ можно сделать этот макрос более безопасным.</p>
 
-<p>Вот <a href="http://codesearch.google.com/codesearch/p?hl=en#OAMlx_jo-ck/src/base/basictypes.h&amp;q=arraysize&amp;exact_package=chromium">код, который используется в Chrome</a>:</p>
+<p>Вот код, который используется в Chrome:</p>
 
 <pre><code class="language-cpp">template &lt;typename T, size_t N&gt;
 char (&amp;ArraySizeHelper(T (&amp;array)[N]))[N];

@@ -56,4 +56,4 @@ Visual Studio:
 
 Нашел небольшой список еще некоторых "[отличий][C vs C++ in compile time]" С и С++, но, пожалуй, этот самый неявный, а значит потенциально опасный.
 
-[C vs C++ in compile time]: http://grprakash.googlepages.com/confusion
+[C vs C++ in compile time]: https://web.archive.org/web/20100115115355/http://grprakash.googlepages.com/confusion

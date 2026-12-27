@@ -31,7 +31,7 @@ categories:
 
 Удивительно, но как-то никогда не задумывался, что блог может на быть [статическом движке][Статический движок].
 
-[Статический движок]: http://www.subspacefield.org/~travis/static_blog_generators.html
+[Статический движок]: https://web.archive.org/web/20111210150113/http://www.subspacefield.org/~travis/static_blog_generators.html
 
 А что, если переехать на [GitHub Pages][]? Там суть в том, что один из твоих репозиториев может стать вебсайтом, который работает на статическом движке [Jekyll][].
 

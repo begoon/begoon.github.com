@@ -80,9 +80,9 @@ categories:
 около двух часов. Это не особо большая проблема для эмулятора на С,
 но для версии на JavaScript может стать проблемой.
 
-[Радио-86РК на JavaScript]: http://radio86.googlecode.com
+[Радио-86РК на JavaScript]: https://rk86.ru/
 [i8080-core]: http://github.com/begoon/i8080-core
-[8080-8085 CPU Exerciser]: http://www.idb.me.uk/sunhillow/8080.html
+[8080-8085 CPU Exerciser]: https://web.archive.org/web/20121009065250/http://www.idb.me.uk/sunhillow/8080.html
 [Vector in FPGA]: http://code.google.com/p/vector06cc/
 
 Итак, после внедрения тестов я мог уже корячить код эмулятора [i8080-core][]

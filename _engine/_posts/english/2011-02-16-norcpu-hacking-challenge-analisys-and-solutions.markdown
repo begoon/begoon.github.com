@@ -142,9 +142,7 @@ bool check(const char *p)
 > 
 > To discover it I've collected NORCPU execution trace and "disassembled" it.
 >
-> Modified NORCPU source and disassembler are attached, and also may be found [there][Max Filippov solution].
-
-[Max Filippov solution]: http://jcmvbkbc.spb.ru/git/?p=dumb/norcpu.git;a=summary
+> Modified NORCPU source and disassembler are attached, and also may be found there.
 
 And a little add-on:
 

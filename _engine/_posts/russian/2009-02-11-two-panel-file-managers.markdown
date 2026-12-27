@@ -32,7 +32,7 @@ categories:
 
 [Midnight Commander]: http://en.wikipedia.org/wiki/Midnight_Commander
 [MC project]: http://www.midnight-commander.org/
-[Сергей Вакуленко]: http://vak.ru/doku.php/proj
-[Bash Commander]: http://groups.google.com/group/bashc/web/overview
+[Сергей Вакуленко]: https://web.archive.org/web/20090310183109/http://vak.ru/doku.php/proj
+[Bash Commander]: https://web.archive.org/web/20090406025936/http://groups.google.com/group/bashc/web/overview
 
 Мне кажется, что наш постсоветский IBM-PC'шный мир привил некоторым из нас не самую плохую привычку к двухпанельным текстовым файловым менеджерам, не так ли?

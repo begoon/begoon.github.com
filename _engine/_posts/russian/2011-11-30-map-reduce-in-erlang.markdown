@@ -19,7 +19,7 @@ categories:
 
 Фактически мой код повторяет пример из "[Programming Erlang][]" и использует модуль `phofs` (parallel higher-order functions) из этой же книги.
 
-[Programming Erlang]: http://pragprog.com/book/jaerlang/programming-erlang
+[Programming Erlang]: https://web.archive.org/web/20111130034647/http://pragprog.com/book/jaerlang/programming-erlang
 
 {% codeblock lang:erlang %}
 -module(find_variables).

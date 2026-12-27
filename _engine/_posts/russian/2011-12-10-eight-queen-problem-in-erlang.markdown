@@ -113,7 +113,7 @@ under_attack({X, Y}, [{Xt, Yt}|L]) ->
 
 Увы, но вот [эта версия][N queens solution with erlang] мне кажется более красивой с точки зрения фукнционального стиля.
 
-[N queens solution with erlang]: http://www.redaelli.org/matteo-blog/2009/01/05/n-queens-solution-with-erlang/
+[N queens solution with erlang]: https://web.archive.org/web/20120203111807/http://www.redaelli.org/matteo-blog/2009/01/05/n-queens-solution-with-erlang/
 
 На всякий случай Makefile для обоих вариантов:
 

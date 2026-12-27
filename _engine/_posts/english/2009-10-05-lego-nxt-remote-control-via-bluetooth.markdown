@@ -14,7 +14,7 @@ I keep going to spread out my projects on Google Code.
 
 This bit is roughly one year old project — the remote control over Bluetooth for [Lego NXT][] using the applet running on a mobile phone.
 
-[Lego NXT]: http://mindstorms.lego.com/en-us/Default.aspx
+[Lego NXT]: https://web.archive.org/web/20091119031905/http://mindstorms.lego.com/en-us/Default.aspx
 
 I've called it unpretentiously — [nxtbtrc][].
 

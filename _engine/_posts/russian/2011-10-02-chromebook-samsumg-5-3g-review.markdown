@@ -111,7 +111,7 @@ WiFi
 
 И еще на [один][Радио-86РК].
 
-[Радио-86РК]: http://radio86.googlecode.com/hg/online/radio86.html
+[Радио-86РК]: https://rk86.ru/
 
 {% img /images/blog/chromebook-samsumg-5-3g-review/chromebook-volcano.jpg %}
 

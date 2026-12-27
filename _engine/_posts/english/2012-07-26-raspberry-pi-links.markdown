@@ -67,7 +67,7 @@ https://projects.drogon.net/raspberry-pi/wiringpi/
 
 http://pypi.python.org/pypi/RPi.GPIO
 
-Homepage: http://raspberry-gpio-python.googlecode.com
+Homepage: https://pypi.org/project/RPi.GPIO/
 
 How to install:
 
@@ -141,7 +141,7 @@ http://bootc.net/archives/2012/05/19/i2c-and-the-raspberry-pi/
 
 ### MCP23017 I2C IO expander
 
-http://nathan.chantrell.net/20120519/raspberry-pi-and-the-mcp23017-i2c-io-expander/
+[http://nathan.chantrell.net/20120519/raspberry-pi-and-the-mcp23017-i2c-io-expander/](https://web.archive.org/web/20120806062116/http://nathan.chantrell.net/20120519/raspberry-pi-and-the-mcp23017-i2c-io-expander/)
 
 
 Complete I2C setup on Raspberry Pi
@@ -265,7 +265,7 @@ RED (TX) -> GPIO 15/RxD (BCD), or 16 (wiringPi)
 
 ### Driver for Mac OSX Lion
 
-http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html
+[http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html](https://web.archive.org/web/20120629204132/http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html)
 
     cd /tmp
     wget http://xbsd.nl/~martijn/log/osx-pl2303.kext.tgz
@@ -295,11 +295,11 @@ Check "kextstat" first, and if "nl.bjaelectronics.driver.PL2303" is there, it ca
 
 ### Driver as a package
 
-http://changux.co/osx-installer-to-pl2303-serial-usb-on-osx-lio
+[http://changux.co/osx-installer-to-pl2303-serial-usb-on-osx-lio](https://web.archive.org/web/20130302191928/http://changux.co/osx-installer-to-pl2303-serial-usb-on-osx-lio)
 
 ### PL-2303 cables on Mac
 
-http://planet-rcs.de/article/mac_serial_port/
+[http://planet-rcs.de/article/mac_serial_port/](https://web.archive.org/web/20120814152235/http://planet-rcs.de/article/mac_serial_port/)
 
 
 WiFi
@@ -313,7 +313,7 @@ Kernel 3.2.21-rpi1+ already has this driver, but it requires firmware.
 
 1. Add the following line to /etc/apt/sources.list:
 
-    deb http://backports.debian.org/debian-backports squeeze-backports non-free
+    `deb http://backports.debian.org/debian-backports squeeze-backports non-free`
 
 2. Update the package index:
 
@@ -342,11 +342,11 @@ Cool gadgets
 
 ### VGA over serial port
 
-http://hobbytronics.co.uk/serial-vga
+[http://hobbytronics.co.uk/serial-vga](https://web.archive.org/web/20121011002611/http://hobbytronics.co.uk/serial-vga)
 
 ### Cardboard case
 
-http://squareitround.co.uk/Resources/Punnet_net_Mk1.pdf
+[http://squareitround.co.uk/Resources/Punnet_net_Mk1.pdf](https://web.archive.org/web/20120617052729/http://squareitround.co.uk/Resources/Punnet_net_Mk1.pdf)
 
 
 Blogs about Raspberry PI
@@ -355,7 +355,7 @@ Blogs about Raspberry PI
 - https://projects.drogon.net/raspberry-pi/
 - http://bootc.net/projects/raspberry-pi-kernel
   * http://bootc.net/
-- http://raspberrypi.homelabs.org.uk/
+- [http://raspberrypi.homelabs.org.uk/](https://web.archive.org/web/20120704163952/http://raspberrypi.homelabs.org.uk/)
 - http://pi.gadgetoid.co.uk/
 - http://codeandlife.com/topics/raspberry-pi/
 - http://blog.mx17.net/category/hardware/raspberry-pi/

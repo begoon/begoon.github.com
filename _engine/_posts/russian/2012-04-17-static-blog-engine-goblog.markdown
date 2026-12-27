@@ -24,7 +24,7 @@ categories:
 Я почти уже было остановился на промежуточном решении -- [Doku Wiki][], например как на [vak.ru][]. Тут движок хоть и динамический, но содержимое страниц хранится в файлах, и есть версионность. Doku можно использовать как движок всего сайта, не только блога. Хоть и дизайн неказистый, зато картинки и произвольные аттачменты поддерживаются системой.
 
 [Doku Wiki]: http://www.dokuwiki.org/dokuwiki
-[vak.ru]: http://vak.ru/doku.php/proj
+[vak.ru]: https://web.archive.org/web/20090310183109/http://vak.ru/doku.php/proj
 
 Был еще вариант, на который я тоже почти подписался -- блог на основе [TiddlyWiki][]. TiddlyWiki -- это мой любимый инструмент на Windows для ведения записей. Я про это уже [писал][Электронная записная книга TiddlyWiki]. Почему только на Windows? Потому что на Маке я просто делаю записи в простых текстовых файлах, располагая их по смыслу в документах или на рабочем столе, а [Spotlight][], который индексирует все и вся на компьютере, моментально позволяет искать по фрагментам слов. Получается, что в ключевых возможностях TiddlyWiki -- мгновенном поиске, уже не особого смысла. Но я отвлекся.
 
@@ -175,7 +175,7 @@ Octopress -- это статический движок блога на базе
 
 В [Makefile][] несколько дополнительных команд для облегчения жизни.
 
-[Makefile]: https://github.com/begoon/begoon.github.com/blob/master/_engine/Makefile
+[Makefile]: https://github.com/begoon/begoon.github.com/blob/43c1c701fa40ab3693be69f633ed5ae08cdd02e2/_engine/Makefile
 
 ## Локальное тестирование
 
@@ -189,7 +189,7 @@ func main() {
 }
 {% endcodeblock %}
 
-[server.go]: https://github.com/begoon/begoon.github.com/blob/master/_engine/server.go
+[server.go]: https://github.com/begoon/begoon.github.com/blob/43c1c701fa40ab3693be69f633ed5ae08cdd02e2/_engine/server.go
 
 Итак:
 

@@ -88,7 +88,7 @@ But I'd like to share about an interesting project called
 "[The Pocket Mini Computer][]" based on Propeller (P8X32A). This project
 uses the "P8X32A QuickStart" evaluation board as a base.
 
-[The Pocket Mini Computer]: http://propellerpowered.wikispaces.com/Pocket+Mini+Computer
+[The Pocket Mini Computer]: https://web.archive.org/web/20121205135706/http://propellerpowered.wikispaces.com/Pocket+Mini+Computer
 
 ![](P8X32A-quick-start.jpg)
 

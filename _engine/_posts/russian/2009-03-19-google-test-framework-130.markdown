@@ -13,7 +13,7 @@ categories:
 Сегодня вышла новая версия [Google Test Framework][] — [1.3.0][GoogleTest 1.3.0].
 
 [Google Test Framework]: http://code.google.com/p/googletest/
-[GoogleTest 1.3.0]: http://googletest.googlecode.com/files/gtest-1.3.0.zip
+[GoogleTest 1.3.0]: https://github.com/google/googletest/releases/tag/release-1.3.0
 
 Радостно, что авторы воплотили [мою идею][Google Test Amalgamation], когда вся библиотека собирается всего в два файла: `gtest-all.cc` и `gtest.h`. Теперь для этого есть специальный скрипт на Питоне. Распаковываем архив `gtest-1.30.zip` и запускаем:
 

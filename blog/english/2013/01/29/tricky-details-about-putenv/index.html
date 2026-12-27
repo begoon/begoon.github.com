@@ -78,7 +78,7 @@ Hudson/Jenkins are usually overloaded, and quite often it causes very
 unexpected issues. After a week we discovered that sometimes the code crashed
 on AIX when calling <code>std::system()</code>. Even more, it crashed inside this
 function, that was for sure. In most cases any &ldquo;strange&rdquo; or &ldquo;magical&rdquo; behaviour
-is related to memory problems. <a href="http://pic.dhe.ibm.com/infocenter/aix/v6r1/index.jsp?topic=%2Fcom.ibm.aix.cmds%2Fdoc%2Faixcmds5%2Ftruss.htm">truss</a>, injected into command lines passed
+is related to memory problems. truss, injected into command lines passed
 to <code>system()</code>, showed that some environment variables in the child process
 had corrupted values.</p>
 

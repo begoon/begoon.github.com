@@ -10,7 +10,7 @@ categories:
 ---
 Вчера был на тренинге [Kevlin Henny][] под названием «Programming with GUTs». (Кевлин автор нескольких книг, например «Things Every Programming Should Know»)
 
-[Kevlin Henny]: http://www.boost.org/users/people/kevlin_henney.html
+[Kevlin Henny]: https://web.archive.org/web/20100426101437/http://www.boost.org/users/people/kevlin_henney.html
 
 <a href="https://www.amazon.co.uk/dp/0596809484"><img border="0" src="/images/covers/amazon/0596809484.jpg" alt=""></a>
 

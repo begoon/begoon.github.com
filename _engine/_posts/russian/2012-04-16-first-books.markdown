@@ -59,7 +59,7 @@ categories:
 
 Морер У., "[Язык ассемблера для персонального компьютера Эпл][]", 1987
 
-[Язык ассемблера для персонального компьютера Эпл]: http://reslib.com/book/Yazik_assemblera_dlya_personaljnogo_kompjyutera_Epl
+[Язык ассемблера для персонального компьютера Эпл]: https://web.archive.org/web/20120425215704/http://reslib.com/book/Yazik_assemblera_dlya_personaljnogo_kompjyutera_Epl
 
 ![](/images/covers/russian/assembler-language-for-apple-compuler-cover.jpg)
 
@@ -87,7 +87,7 @@ categories:
 
 Гербер Шилдт, "[Язык СИ для профессионалов][]", 1989
 
-[Язык СИ для профессионалов]: http://knigi.tr200.net/v.php?id=64308
+[Язык СИ для профессионалов]: https://web.archive.org/web/20120426103922/http://knigi.tr200.net/v.php?id=64308
 
 ![](/images/covers/russian/language-c-for-professionals-cover.jpg)
 

@@ -23,9 +23,8 @@ categories:
 
 [Статья на Хабре]: http://habrahabr.ru/blogs/google_chrome/119815/
 
-Вот [код, который используется в Chrome][Код в Хроме]:
+Вот код, который используется в Chrome:
 
-[Код в Хроме]: http://codesearch.google.com/codesearch/p?hl=en#OAMlx_jo-ck/src/base/basictypes.h&q=arraysize&exact_package=chromium
 
 {% codeblock lang:cpp %}
 template <typename T, size_t N>

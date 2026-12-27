@@ -60,4 +60,4 @@ int main() {
 * [Google запрещает параметры по умолчанию для своих разработчиков][Google on default arguments]
 
 [Статический анализ кода - Coverity, Klocwork]: /blog/russian/2009/02/23/static-code-analysis-coverity-klocwork/
-[Google on default arguments]: http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml?showone=Default_Arguments#Default_Arguments
+[Google on default arguments]: https://google.github.io/styleguide/cppguide.html#Default_Arguments

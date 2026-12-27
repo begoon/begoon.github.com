@@ -9,7 +9,7 @@ I have tested a quite interesting breakout board -- [Serial VGA][]. It
 allows to organize multi-windows textual output via RS-232 (TTL) on a VGA
 monitor.
 
-[Serial VGA]: http://www.hobbytronics.co.uk/serial-vga
+[Serial VGA]: https://web.archive.org/web/20121011002611/http://www.hobbytronics.co.uk/serial-vga
 
 ![](IMG_1284.jpg)
 

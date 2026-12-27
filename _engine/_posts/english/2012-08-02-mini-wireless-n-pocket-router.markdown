@@ -11,7 +11,7 @@ categories:
 ---
 Quite often in hotel rooms you can only find Ethernet. But what am I supposed to do with iPhone and iPad then? So, I bought this tiny little device some time ago:
 
-<a href="https://www.amazon.co.uk/dp/B004YNK9O6">Palm-Size Portable Mini Travel 2 in 1 Wireless N 802.11n/g WLAN Network Router / Client Adapter</a>
+Palm-Size Portable Mini Travel 2 in 1 Wireless N 802.11n/g WLAN Network Router / Client Adapter
 
 
 

@@ -20,7 +20,7 @@ categories:
 
 Купил я вот такой девайс на двенадцать сосков.
 
-<a href="https://www.amazon.co.uk/dp/B0051PGX2I">Satechi 12 Port USB Hub with Power Adapter &amp; 2 Control Switches</a>
+Satechi 12 Port USB Hub with Power Adapter &amp; 2 Control Switches
 
 ![](/images/blog/usb-stick-raid/satechi-12-usb-port-extender.jpg)
 

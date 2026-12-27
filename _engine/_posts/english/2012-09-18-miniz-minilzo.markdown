@@ -23,7 +23,7 @@ Two compression libraries were discovered:
 * [miniz][] (zlib and deflate algorithms)
 * [minilzo][] (LZO algorithm)
 
-[miniz]: http://code.google.com/p/miniz/
+[miniz]: https://github.com/richgel999/miniz
 [minilzo]: http://www.oberhumer.com/opensource/lzo/#minilzo
 
 The selection criteria were:

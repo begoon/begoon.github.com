@@ -61,4 +61,4 @@ Eric Sink написал книгу "[Version Control by Example][]", в кот�
 > 
 > When using a VCS, you shouldn’t comment out a big section of code simply because you think you might need it someday. **Just delete it**. The previous version of the file is still in your version control history, so you can always get it back if and when you need it. This practice is particularly important for web developers, where the commented-out stuff may adversely affect your page load times.
 
-[Version Control by Example]: http://www.ericsink.com/vcbe/
+[Version Control by Example]: https://web.archive.org/web/20120512085444/http://www.ericsink.com/vcbe/

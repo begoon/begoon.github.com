@@ -11,13 +11,13 @@ categories:
 ---
 Многие читали [стандарт кодирования на С++ от Google][Google Coding Standard].
 
-[Google Coding Standard]: http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml
+[Google Coding Standard]: https://google.github.io/styleguide/cppguide.html
 
 Для себя я его давно использую, а на работе удалось продавить его фрагменты в наш внутренний стандарт.
 
 В качестве приятного бонуса Google раздает задорную утилитку [cpplint][], для быстрой проверки исходника на С++ на соответствие правилам и для генерации отчета, понимаемого средой разработки (например, Visual Studio). Написана она на Питоне, так что для ее использования его надо установить.
 
-[cpplint]: http://google-styleguide.googlecode.com/svn/trunk/cpplint/cpplint.py
+[cpplint]: https://github.com/cpplint/cpplint
 
 Я прикрутил `cpplint` себе в Студию, чтобы можно было проверять исходники прямо в редакторе.
 

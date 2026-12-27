@@ -14,7 +14,7 @@ and being able to see the sea from his office, Anthony develops and
 maintains C++ libraries, participates in proposals for the C++
 standard and runs a company called "[Just Software solutions][]".
 
-[Anthony Williams]: http://www.boost.org/users/people/anthony_williams.html
+[Anthony Williams]: https://web.archive.org/web/20120515094553/http://www.boost.org/users/people/anthony_williams.html
 
 - - - 
 

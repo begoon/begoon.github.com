@@ -27,7 +27,7 @@ categories:
 
 Появилась [новая версия 0.1.0][].
 
-[новая версия 0.1.0]: http://luascript.googlecode.com/files/luascript-0.1.0.zip
+[новая версия 0.1.0]: https://web.archive.org/web/20121008201711/http://luascript.googlecode.com/files/luascript-0.1.0.zip
 
 В ней добавлено:
 

@@ -33,7 +33,7 @@ Links to various resources about GMC-4
   - [Programming the Gakken GMC-4 Microcomputer](/gmc4/otona_gmc.html),
     architecture and instruction set (english)
   - [GMC-4 Microcomputer Manual](/gmc4/doc/GMC-4 Microcomputer Manual.pdf) (english)
-  - [About GMC-4 (introduction, instruction set, simulator, compiler)](http://www.pwv.co.jp/~take/TakeWiki/index.php?GMC-4%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E3%83%BC)
+  - [About GMC-4 (introduction, instruction set, simulator, compiler)](https://web.archive.org/web/20130515112909/http://www.pwv.co.jp/~take/TakeWiki/index.php?GMC-4%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%A9%E3%83%BC)
   - [GMC-4 microcomputer](/blog/english/2012/07/04/gmc-4/) (english)
 
 * Firmware
@@ -60,29 +60,29 @@ Links to various resources about GMC-4
 * Blogs
 
   - http://blog.nshdot.com/search/label/gmc-4/
-  - http://airvariable.asablo.jp/blog/cat/gmc-4/
+  - [http://airvariable.asablo.jp/blog/cat/gmc-4/](https://web.archive.org/web/20120608141859/http://airvariable.asablo.jp/blog/cat/gmc-4/)
   - http://100year.cocolog-nifty.com/blog/gmc4/
-  - http://www.geocities.jp/yasuho68k/gmc4/ (a bunch of sample programs)
+  - [http://www.geocities.jp/yasuho68k/gmc4/](https://web.archive.org/web/20130323131754/http://www.geocities.jp/yasuho68k/gmc4/) (a bunch of sample programs)
   - http://d.hatena.ne.jp/yasuho/searchdiary?word=%2A%5B4%A5%D3%A5%C3%A5%C8%A5%DE%A5%A4%A5%B3%A5%F3%5D
 
 * Simulators
 
   - [GMC-4 simulator](http://dansan.air-nifty.com/blog/gmc4-simulator.html)
     ([screenshot](/gmc4/images/gmc4-simulator-windows.png))
-  - [FX-microcomputer R-165 simulator](http://homepage2.nifty.com/kocha_web/fxms/fxms.html) 
+  - FX-microcomputer R-165 simulator 
     ([screenshot](/gmc4/images/fx-164-simulator.png))
-  - [On Android](https://sites.google.com/site/shuitic2000/home22)
+  - [On Android](https://web.archive.org/web/20160429095327/https://sites.google.com/site/shuitic2000/home22)
 
 * Loaders
 
   - [GMC-4 Microcomputer USB loader based on UBW](/blog/english/2012/07/25/gmc4-loader-assembled/) (english)
   - [GMC-4 USB loader based on the AVR controller](http://100year.cocolog-nifty.com/blog/2009/08/gmc-4-loaderusb.html)
-  - [GMC-4 loader based a PIC development board](http://airvariable.asablo.jp/blog/2009/08/21/4530702)
+  - [GMC-4 loader based a PIC development board](https://web.archive.org/web/20160314151407/http://airvariable.asablo.jp/blog/2009/08/21/4530702)
 
 * Assemblers
 
   - http://www.musashinodenpa.com/misc/GMC4/
-  - http://slashdot.jp/~roto/journal/481254
+  - slashdot.jp/~roto/journal/481254
   - https://github.com/jasperla/gmc4-as/
   - http://fxm.piroyan.com/
   - http://d.hatena.ne.jp/nicotakuya/20090702/1246521731

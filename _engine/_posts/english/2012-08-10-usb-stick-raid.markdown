@@ -20,7 +20,7 @@ An idea occured to join them all together into RAID, for example, a concatenated
 
 I've bought an extender with 12 ports.
 
-<a href="https://www.amazon.co.uk/dp/B0051PGX2I">Satechi 12 Port USB Hub with Power Adapter &amp; 2 Control Switches</a>
+Satechi 12 Port USB Hub with Power Adapter &amp; 2 Control Switches
 
 ![](/images/blog/usb-stick-raid/satechi-12-usb-port-extender.jpg)
 

@@ -36,4 +36,4 @@ categories:
 
 Хочу следующим попробовать [6.002x: Circuits and Electronics][]. Интересно, чем и как они заменят в онлайне практические занятия, без которых электроника невозможна.
 
-[6.002x: Circuits and Electronics]: https://www.edx.org/courses/MITx/6.002x/2012_Fall/about
+[6.002x: Circuits and Electronics]: https://web.archive.org/web/20120808112420/https://www.edx.org/courses/MITx/6.002x/2012_Fall/about

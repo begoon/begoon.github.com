@@ -67,7 +67,7 @@
   <main id="home">
     <h1>Google Test Framework 1.4.0</h1>
 <div id="post">
-  <p>Вчера гугловцы анонсировали новую версию моей любимой библиотеки тестирования <a href="http://code.google.com/p/googletest">Google C++ Testing Framework</a> - <a href="http://googletest.googlecode.com/files/gtest-1.4.0.zip">1.4.0</a>.</p>
+  <p>Вчера гугловцы анонсировали новую версию моей любимой библиотеки тестирования <a href="http://code.google.com/p/googletest">Google C++ Testing Framework</a> - <a href="https://github.com/google/googletest/releases/tag/release-1.4.0">1.4.0</a>.</p>
 
 <p>Одна из главных новых возможностей - это <a href="http://code.google.com/p/googletest/wiki/AdvancedGuide#Extending_Google_Test_by_Handling_Test_Events">event listener API</a>. А попросту говоря, возможность полностью контролировать процесс печати результатов тестирования. Это позволяет формировать отчеты по тестированию в нужном формате без изменения кода библиотеки.</p>
 
@@ -227,7 +227,7 @@ Expected: 1
 
 <p>Также из значимого можно отметить новый ключ командной строки ~, позволяющий запускать тесты в случайном порядке. Ключом <code>--gtest_random_seed=SEED</code> можно &ldquo;управлять&rdquo; случайностью этого порядка. Если <code>SEED</code> равен 0, то случайность будет действительно случайной, так как случайная последовательность будет определяться текущим временем.</p>
 
-<p>Что приятно, теперь формат XML файлов, генерируемых при использовании ключа <code>--gtest_output</code>, полностью совместим с форматом <a href="http://junit.sourceforge.net/">JUnit</a>. Это значит, что, например, система автоматической сборки, тестирования и интеграции <a href="https://hudson.dev.java.net/">Hudson</a> теперь понимает отчеты Google Test без дополнительный конвертации.</p>
+<p>Что приятно, теперь формат XML файлов, генерируемых при использовании ключа <code>--gtest_output</code>, полностью совместим с форматом <a href="http://junit.sourceforge.net/">JUnit</a>. Это значит, что, например, система автоматической сборки, тестирования и интеграции <a href="https://web.archive.org/web/20070611103432/https://hudson.dev.java.net/">Hudson</a> теперь понимает отчеты Google Test без дополнительный конвертации.</p>
 
 <p>Также теперь при работе в Visual Studio сообщения о сбойных тестах выводятся прямо в окно &ldquo;Output&rdquo;, что позволяет, кликая на них, сразу находить строки, где сбоят тесты. Здорово, что данная фича <a href="http://code.google.com/p/googletest/source/detail?r=283">основана на моем коде</a>.</p>
 

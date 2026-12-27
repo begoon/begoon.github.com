@@ -8,7 +8,7 @@
 Пощупал интересную платку -- [Serial VGA][]. Позволяет через RS-232 (TTL)
 на VGA экране (800x600) организовать многооконный текстовый вывод.
 
-[Serial VGA]: http://www.hobbytronics.co.uk/serial-vga
+[Serial VGA]: https://web.archive.org/web/20121011002611/http://www.hobbytronics.co.uk/serial-vga
 
 ![](IMG_1284.jpg)
 

@@ -109,7 +109,7 @@ Of course, I checked out the [right website][].
 
 And [another one][Radio-86RK].
 
-[Radio-86RK]: http://radio86.googlecode.com/hg/online/radio86.html
+[Radio-86RK]: https://rk86.ru/
 
 {% img /images/blog/chromebook-samsumg-5-3g-review/chromebook-volcano.jpg %}
 

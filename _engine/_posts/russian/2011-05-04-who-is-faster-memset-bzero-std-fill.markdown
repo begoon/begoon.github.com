@@ -13,7 +13,7 @@ categories:
 ---
 У нас тут идет второй день тренинг по С++ и unit-тестированию. Ведет [Kevlin Henney][]. Отличный дядка.
 
-[Kevlin Henney]: http://www.boost.org/users/people/kevlin_henney.html
+[Kevlin Henney]: https://web.archive.org/web/20100426101437/http://www.boost.org/users/people/kevlin_henney.html
 
 Все как обычно -- стараемся приучать к культуре разработки через тесты, ну и попутно склонить патриотов С к С++, убедив их, что на С++ можно таки писать также эффективно, как и на С. Да еще и в разы быстрее.
 

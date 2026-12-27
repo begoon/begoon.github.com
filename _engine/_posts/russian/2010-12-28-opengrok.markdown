@@ -14,7 +14,7 @@ categories:
 
 Большинство систем контроля версий имеют веб-интерфейс для подобных целей. Также есть независимые системы, и одна из них называется [Opengrok][].
 
-[Opengrok]: http://hub.opensolaris.org/bin/view/Project+opengrok/WebHome
+[Opengrok]: https://oracle.github.io/opengrok/
 
 {% img /images/blog/opengrok.jpg %}
 
@@ -22,7 +22,7 @@ categories:
 
 Кстати, можно [вживую пощупать Opengrok на исходниках OpenSolaris’а][Opengrok on Solaris].
 
-[Opengrok on Solaris]: http://src.opensolaris.org/source/
+[Opengrok on Solaris]: https://web.archive.org/web/20110101205521/http://src.opensolaris.org/source/
 
 В общем, лично у меня крайне положительный опыт работы с этой системой на весьма значительной по размеру, разнообразию языков и подключенных одновременно VCS кодовой базе. Всячески рекомендую.
 

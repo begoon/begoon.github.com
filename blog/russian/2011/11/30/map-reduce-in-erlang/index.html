@@ -75,7 +75,7 @@
 
 <p>Теперь Эрланг. Тут хочется замутить что-нибудь более кучерявое, чем последовательный обход файлов. MapReduce как раз в тему - можно составить список файлов, затем анализ каждого файла делать параллельно (Map), аккумулируя найденные имена переменных, и в конце обработать все полученные входждение (Reduce), в нашем случае просто подсчитать количество вхождения каждой переменной.</p>
 
-<p>Фактически мой код повторяет пример из &ldquo;<a href="http://pragprog.com/book/jaerlang/programming-erlang">Programming Erlang</a>&rdquo; и использует модуль <code>phofs</code> (parallel higher-order functions) из этой же книги.</p>
+<p>Фактически мой код повторяет пример из &ldquo;<a href="https://web.archive.org/web/20111130034647/http://pragprog.com/book/jaerlang/programming-erlang">Programming Erlang</a>&rdquo; и использует модуль <code>phofs</code> (parallel higher-order functions) из этой же книги.</p>
 
 <pre><code class="language-erlang">-module(find_variables).
 -export([main/0, find_variables_in_file/2, process_found_variables/3]).

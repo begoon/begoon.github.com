@@ -23,7 +23,7 @@ Git/ssh как сервер на Windows - это целая тема, так к
 
 Благодаря двум ([1][Setting up a Msysgit Server with copSSH on Windows], [2][Setup a Git server on Windows machine, with MSysGit and CopSSH]) ссылкам удалось настроить [CopSSH][] в паре с [msysgit][].
 
-[CopSSH]: http://www.itefix.no/i2/copssh
+[CopSSH]: https://web.archive.org/web/20111204025319/http://www.itefix.no/i2/copssh
 [msysgit]: http://code.google.com/p/msysgit/
 
 Далее Git на клиентских машинах. С Linux и Windows все совсем просто (на Windows используется тот же msysgit).
@@ -51,6 +51,6 @@ P.S. С CopSSH интересная история. Вчера (21 ноября)
 * [Setting up a Msysgit Server with copSSH on Windows][]
 * [Setup a Git server on Windows machine, with MSysGit and CopSSH][]
 
-[Setting up a Msysgit Server with copSSH on Windows]: http://www.timdavis.com.au/git/setting-up-a-msysgit-server-with-copssh-on-windows/
+[Setting up a Msysgit Server with copSSH on Windows]: https://web.archive.org/web/20111122172323/http://www.timdavis.com.au/git/setting-up-a-msysgit-server-with-copssh-on-windows/
 [Setup a Git server on Windows machine, with MSysGit and CopSSH]: http://java2cs2.blogspot.com/2010/03/setup-git-server-on-windows-machine.html
 

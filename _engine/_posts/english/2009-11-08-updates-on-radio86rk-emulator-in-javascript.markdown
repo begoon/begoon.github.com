@@ -16,7 +16,7 @@ In spare time I have been slowly, savouring and gladly working on [the emulator 
 
 Just as in the good old days but now it [works in a browser][Emulator].
 
-[Emulator]: http://radio86.googlecode.com/hg/online/radio86.html
+[Emulator]: https://rk86.ru/
 
 {% img /images/blog/rk.gif %}
 

@@ -14,7 +14,7 @@ categories:
 
 Сегодня на ринге Студия 2010, [lcc][] и [tcc][]. Все три я активно использую под Windows для языка С.
 
-[lcc]: http://www.cs.virginia.edu/~lcc-win32/
+[lcc]: https://web.archive.org/web/20110211150450/http://www.cs.virginia.edu/~lcc-win32/
 [tcc]: http://bellard.org/tcc/
 
 Сравнивать будем на любимом решете Эратосфена (`erato-c-int.c`):

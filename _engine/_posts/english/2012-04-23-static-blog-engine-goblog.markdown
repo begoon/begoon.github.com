@@ -26,7 +26,7 @@ I almost cannot explain why, but the idea of dynamic blog engines like WordPress
 I was almost ready to choose an intermediate solution -- [Doku Wiki][], for example, [vak.ru][]. This engine is dynamic, but it stores the posts as files. Plus, it supports versioning. Doku can be used as the engine for the whole site, not only the blog. Though its design is unsightly, but pictures and other arbitrary attachments are handled by Doku automatically.
 
 [Doku Wiki]: http://www.dokuwiki.org/dokuwiki
-[vak.ru]: http://vak.ru/doku.php/proj
+[vak.ru]: https://web.archive.org/web/20090310183109/http://vak.ru/doku.php/proj
 
 There was another option, which I almost signed up for -- [TiddlyWiki][]. TiddlyWiki is my favorite tool on Windows for notes. Why only Windows? Because on Mac I simply use regular plain text files in Documents or Desktop, and [Spotlight][] provides the instant search. Therefore on Mac the instant search, the killer feature of TiddlyWiki, didn't make any sense. But I digressed.
 
@@ -173,7 +173,7 @@ Almost immediately the files become visible at [demin.ws][].
 
 In [Makefile][] there is a couple of extra commands making life easier.
 
-[Makefile]: https://github.com/begoon/begoon.github.com/blob/master/_engine/Makefile
+[Makefile]: https://github.com/begoon/begoon.github.com/blob/43c1c701fa40ab3693be69f633ed5ae08cdd02e2/_engine/Makefile
 
 ## Local testing
 

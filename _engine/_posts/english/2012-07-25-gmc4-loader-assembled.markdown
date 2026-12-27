@@ -18,7 +18,7 @@ I decided to build my own USB loader for [GMC-4][GMC-4 Microcomputer]. Following
 
 This is a [USB Bit Whacker][], a development board based on PIC18. Its default firmware allows to control I/O pins via [simple commands][UBW FW 1.49] over a virtual serial port.
 
-[USB Bit Whacker]: http://www.sparkfun.com/products/762
+[USB Bit Whacker]: https://web.archive.org/web/20120622234733/http://www.sparkfun.com/products/762
 [UBW FW 1.49]: http://schmalzhaus.com/UBW/Doc/FirmwareDDocumentation_v149.html
 
 Schematic.

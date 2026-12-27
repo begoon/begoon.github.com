@@ -81,7 +81,7 @@
 
 <h2>«Хьюстон! У нас проблема!»</h2>
 
-<p>За последний год я несколько раз вынужден был подавать на американскую визу в посольстве в Лондоне. Каждый раз мне говорили, что конкретно в моем случае требуется «administrative processing». Документы то у тебя принимают, но потом вместо визы дают номерок (batch number) и говорят периодически заглядывать на их сайт, где есть PDF-ка, в которой по данному номеру следует искать указания, что делать дальше (досылать еще документы, посылать паспорт и т.д.). Нажимаешь на <a href="http://photos.state.gov/libraries/unitedkingdom/164203/cons-visa/admin_processing_dates.pdf">ссылку</a>, открывается файл, жмешь CTRL-F, вводишь номер (batch number) и вперед.</p>
+<p>За последний год я несколько раз вынужден был подавать на американскую визу в посольстве в Лондоне. Каждый раз мне говорили, что конкретно в моем случае требуется «administrative processing». Документы то у тебя принимают, но потом вместо визы дают номерок (batch number) и говорят периодически заглядывать на их сайт, где есть PDF-ка, в которой по данному номеру следует искать указания, что делать дальше (досылать еще документы, посылать паспорт и т.д.). Нажимаешь на <a href="https://web.archive.org/web/20121018145150/http://photos.state.gov/libraries/unitedkingdom/164203/cons-visa/admin_processing_dates.pdf">ссылку</a>, открывается файл, жмешь CTRL-F, вводишь номер (batch number) и вперед.</p>
 
 <p>Возникла идея автоматизации &ndash; сделать приложение для айфона, в которое может вбить номер заявки один раз, и затем одним нажатием на кнопку получать статус обработки визы. Приложение должно уметь скачивать PDF файл, парсить его и вычленять данные по заявке.</p>
 
@@ -104,17 +104,17 @@
 
 <p><strong>Предупреждение</strong>: <em>Ссылки снизу содержат мой личный номер партнерской программы с Амазоном. От возможных покупок, совершенных после перехода по этим ссылкам, я могу получить небольшой процент. Если вас это не устраивает, пожалуйста, не нажимайте на ссылки, или вручную «почистите» URL через cut-paste. Спасибо за понимание.</em></p>
 
-<p>1. <a href="https://www.amazon.co.uk/dp/B007OWBAB0">iOS Programming: The Big Nerd Ranch Guide, 3/e (Big Nerd Ranch Guides)</a></p>
+<p>1. iOS Programming: The Big Nerd Ranch Guide, 3/e (Big Nerd Ranch Guides)</p>
 
-<p><a href="https://www.amazon.co.uk/dp/B007OWBAB0"><img border="0" src="/images/covers/amazon/B007OWBAB0.jpg" alt=""></a></p>
+<p><img border="0" src="/images/covers/amazon/B007OWBAB0.jpg" alt=""></p>
 
 <p>2. <a href="https://www.amazon.co.uk/dp/0321706285">Objective-C Programming: The Big Nerd Ranch Guide (Big Nerd Ranch Guides)</a></p>
 
 <p><a href="https://www.amazon.co.uk/dp/0321706285"><img border="0" src="/images/covers/amazon/0321706285.jpg" alt=""></a></p>
 
-<p>3. <a href="https://www.amazon.co.uk/dp/B006GFZ288">Programming in Objective-C (4th Edition) (Developer&rsquo;s Library)</a></p>
+<p>3. Programming in Objective-C (4th Edition) (Developer&rsquo;s Library)</p>
 
-<p><a href="https://www.amazon.co.uk/dp/B006GFZ288"><img border="0" src="/images/covers/amazon/B006GFZ288.jpg" alt=""></a></p>
+<p><img border="0" src="/images/covers/amazon/B006GFZ288.jpg" alt=""></p>
 
 <p>А еще есть один волшебный бесплатный документ &ndash;  «<a href="http://pierre.chachatelier.fr/programmation/fichiers/cpp-objc-en.pdf">From C++ to Objective-C</a>».</p>
 
@@ -159,7 +159,7 @@
 
 <h2>Парсер PDF</h2>
 
-<p>Как уже было сказано, файл, содержащий информацию из посольства, в формате PDF. Описание этого формата доступно на <a href="http://www.adobe.com/devnet/pdf/pdf_reference_archive.html">сайте Adobe</a>. Я использовал документ «<a href="http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/pdf_reference_archives/PDFReference.pdf">PDF Reference third edition, Version 1.4</a>».</p>
+<p>Как уже было сказано, файл, содержащий информацию из посольства, в формате PDF. Описание этого формата доступно на <a href="http://www.adobe.com/devnet/pdf/pdf_reference_archive.html">сайте Adobe</a>. Я использовал документ «<a href="https://web.archive.org/web/20121013232344/http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/pdf_reference_archives/PDFReference.pdf">PDF Reference third edition, Version 1.4</a>».</p>
 
 <p>Разбор PDF у меня реализован весьма кондово. Так как данные приходят порциями, то мы будем анализировать документ по частям, последовательно. Каждую новую порцию данных добавляем в буфер и пытаемся в нем разобрать формат PDF. Сначала ищем фрагменты, обрамленные в маркеры <code>stream</code> и <code>endstream</code>. Содержимое каждого такого блока «разжимаем» через <code>zlib/inflate</code>. После это уже чистый текст, и мы в нем ищем наш batch number, конечно, с учетом языка разметки PDF. Если номер обнаружен, то печатаем его и переходим к следующему блоку.</p>
 

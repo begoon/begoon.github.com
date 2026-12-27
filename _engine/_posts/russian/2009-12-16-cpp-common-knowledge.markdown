@@ -11,8 +11,8 @@ categories:
 ---
 Побывал на тренинге [Steve Dewhurst][]'а "[C++ Common Knowledge][]". У меня уже давно есть его книга:
 
-[Steve Dewhurst]: http://semantics.org/instructorbio.html
-[C++ Common Knowledge]: http://semantics.org/courses/Cpp-Common-Knowledge-Training.html
+[Steve Dewhurst]: https://web.archive.org/web/20100816061359/http://semantics.org/instructorbio.html
+[C++ Common Knowledge]: https://web.archive.org/web/20090924020908/http://semantics.org/courses/Cpp-Common-Knowledge-Training.html
 
 <a href="https://www.amazon.co.uk/dp/0321321928"><img border="0" src="/images/covers/amazon/0321321928.jpg" alt=""></a>
 

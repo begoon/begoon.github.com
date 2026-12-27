@@ -34,9 +34,9 @@
 
 [Диета и спорт для ленивых]: http://lazy-diet.tumblr.com/
 [Tumblr]: http://tumblr.com/
-[ACCU 2013]: http://accu.org/index.php/conferences/accu_conference_2013
+[ACCU 2013]: https://web.archive.org/web/20130521045548/http://accu.org/index.php/conferences/accu_conference_2013
 [@begoon]: http://instagram.com/begoon/
-[еда]: http://statigr.am/tag/slowcarb_begoon/
+[еда]: https://web.archive.org/web/20130610055217/http://statigr.am/tag/slowcarb_begoon/
 
 Мне до Бристоля два часа на машине, и это было удобно. А тот момент я уже
 "сидел" на диете Slow-Carb, поэтому поездка не обошлась без ее элементов.

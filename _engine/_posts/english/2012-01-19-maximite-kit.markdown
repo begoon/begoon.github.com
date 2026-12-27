@@ -35,7 +35,7 @@ I liked Maximite, but soldering is not my favourite activity. Unfortunately it i
 
 I ordered the [kit from Altronics][] and soon after it arrived.
 
-[kit from Altronics]: http://www.altronics.com.au/index.asp?area=item&id=K9550
+[kit from Altronics]: https://web.archive.org/web/20120123054315/http://www.altronics.com.au/index.asp?area=item&id=K9550
 
 Only the microprocessor was already soldered because soldering such form factor chip isn’t an easy task.
 
@@ -154,6 +154,6 @@ For beginners, even kids, interested in microelectronics, Maximite is simply a g
 
 When my brother was building [Radio-86RK Emulator][] and Spectrum about twenty years ago, there was a joke about DIY projects published in radio electronics magazines: if a author says that his device doesn’t required any tuning, there is at least a little chance to get it working; but the author says that his device does require some minor tuning...
 
-[Radio-86RK Emulator]: http://radio86.googlecode.com/hg/online/radio86.html
+[Radio-86RK Emulator]: https://rk86.ru/
 
 Anyway, if you want to come back to your 8-bit youth with a soldering iron in hands — build Maximite.

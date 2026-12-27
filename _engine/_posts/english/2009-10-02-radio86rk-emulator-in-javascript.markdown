@@ -31,7 +31,7 @@ The next generation of dear RK was for Windows and based on [SDL][]. But there w
 
 But a couple of days ago I have come across this - the [emulator of Sinclair ZX Spectrum][jsspeccy] written on pure JavaScript (no applets, activex etc.)
 
-[jsspeccy]: http://matt.west.co.tt/spectrum/jsspeccy/
+[jsspeccy]: https://web.archive.org/web/20090926024813/http://matt.west.co.tt/spectrum/jsspeccy/
 
 I was impressed and inspired so after a day or two my old little RK monster has been born again and its new platform is JavaScript. It seems that proper browsers now already provide quite good JavaScript performance. 2D graphics are implemented via `canvas` HTML5 tag.
 
@@ -42,7 +42,7 @@ The project comes out as [Radio-86РК in JavaScript][] (in Russian).
 The emulator and games live in the one single file [radio86.html][]. By clicking on this link the emulator gets started right in a browser. There is the game selector at the bottom, and the possibility to play around with screen dimensions and speed.
 Even if you do not understand Russian there is no problem at all. Just launch the emulator, select a game and try to play. Most of games use the arrows for movements and the space bar to shoot/jump/take/etc. You will definitely feel the spirit of those 8-bit B&W dodgy games. Have a fun!
 
-[radio86.html]: http://radio86.googlecode.com/hg/online/radio86.html
+[radio86.html]: https://rk86.ru/
 
 In general the emulation works on the Intel 8080 commands level.
 

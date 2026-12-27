@@ -12,7 +12,7 @@ categories:
 
 Мы использует для этих нужд [Hudson][]. Написано на Java, управляется через веб-интерфейс.
 
-[Hudson]: https://hudson.dev.java.net/
+[Hudson]: https://web.archive.org/web/20070611103432/https://hudson.dev.java.net/
 
 Несмотря на мою нелюбовь к Java, лично я мирно ужился с этой программой.
 

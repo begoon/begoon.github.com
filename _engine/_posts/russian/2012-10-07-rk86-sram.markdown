@@ -41,7 +41,7 @@ categories:
 Я, конечно, не спец, но внешне плата спаяна классно, а в корпусе смотрится
 вообще супер, за что автору большое спасибо.
 
-[CPU Exerciser]: http://www.idb.me.uk/sunhillow/8080.html
+[CPU Exerciser]: https://web.archive.org/web/20121009065250/http://www.idb.me.uk/sunhillow/8080.html
 
 Сам проект подробно описан тут - [radio86rk.pbworks.com][Проект РК SRAM].
 
@@ -88,4 +88,4 @@ categories:
 * [Купить/связаться с автором Радио-86РК SRAM][Купить РК SRAM]
 * [Проект эмуляции клавиатур старых компьютеров][Клавиатура caro]
 
-[Клавиатура caro]: http://zx.pk.ru/showthread.php?t=9294
+[Клавиатура caro]: https://web.archive.org/web/20130821221050/http://zx.pk.ru/showthread.php?t=9294

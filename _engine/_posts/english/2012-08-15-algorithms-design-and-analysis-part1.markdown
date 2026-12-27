@@ -34,4 +34,4 @@ Nowaday if someone says that he or she has no money for an expensive and famous 
 
 I'm up to try [6.002x: Circuits and Electronics][] next. Just curious how they do a practical part for electronics online.
 
-[6.002x: Circuits and Electronics]: https://www.edx.org/courses/MITx/6.002x/2012_Fall/about
+[6.002x: Circuits and Electronics]: https://web.archive.org/web/20120808112420/https://www.edx.org/courses/MITx/6.002x/2012_Fall/about

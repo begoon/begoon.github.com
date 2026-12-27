@@ -16,11 +16,10 @@ Hudson/Jenkins are usually overloaded, and quite often it causes very
 unexpected issues. After a week we discovered that sometimes the code crashed
 on AIX when calling `std::system()`. Even more, it crashed inside this
 function, that was for sure. In most cases any "strange" or "magical" behaviour
-is related to memory problems. [truss][], injected into command lines passed
+is related to memory problems. truss, injected into command lines passed
 to `system()`, showed that some environment variables in the child process
 had corrupted values.
 
-[truss]: http://pic.dhe.ibm.com/infocenter/aix/v6r1/index.jsp?topic=%2Fcom.ibm.aix.cmds%2Fdoc%2Faixcmds5%2Ftruss.htm
 
 We began investigating the new class, `EnvironmentVariablesManager`. Below
 is its simplified version but still containing a tricky bug. You may try

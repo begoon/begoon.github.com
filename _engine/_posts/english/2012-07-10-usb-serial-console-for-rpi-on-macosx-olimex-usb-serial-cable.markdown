@@ -17,7 +17,7 @@ I decided to buy [Olimex USB To Serial Cable]. It was available on eBay as [Olim
 
 This cable provides 3.3V output levels which are strongly recommended for RPi (not 5V), and its 3 wires with female plugs can be directly connected to the RPi GPIO P1 header.
 
-[Olimex USB To Serial Cable]: https://www.olimex.com/dev/usb-serial-cable.html
+[Olimex USB To Serial Cable]: https://web.archive.org/web/20120623043438/https://www.olimex.com/dev/usb-serial-cable.html
 [Olimex USB-SERIAL-CABLE Olinuxino console cable alternative to Raspberry Pi]: http://www.ebay.co.uk/itm/Olimex-USB-SERIAL-CABLE-Olinuxino-console-cable-alternative-to-Raspberry-Pi-/280917749304?pt=UK_BOI_Electrical_Components_Supplies_ET&hash=item416800ae38
 
 ![](/images/blog/olimex-cable/olimex-usb-serial-cable-olinuxino-console-cable.png)
@@ -30,7 +30,7 @@ I checked the Product ID and Manufacturer on the Olimex cable. When the cable is
 
 Googling for a Prolific driver for Mac brought me to a great blog post, called "[PL2303 Serial-USB on OSX Lion][]". Following the instructions I installed the driver and connected to Raspberry Pi.
 
-[PL2303 Serial-USB on OSX Lion]: http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html
+[PL2303 Serial-USB on OSX Lion]: https://web.archive.org/web/20120629204132/http://xbsd.nl/2011/07/pl2303-serial-usb-on-osx-lion.html
 
 In short I did the following:
 

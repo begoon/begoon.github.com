@@ -31,7 +31,7 @@ At the moment I have another attack of hate to Blogspot and as a consequence loo
 
 Surprisingly I never considered using [static blog engines][].
 
-[static blog engines]: http://www.subspacefield.org/~travis/static_blog_generators.html
+[static blog engines]: https://web.archive.org/web/20111210150113/http://www.subspacefield.org/~travis/static_blog_generators.html
 
 What if just simply migrate to [GitHub Pages][]? It converts one of your repositories to a website which can be also processed by [Jekyll][], a static engine from Tom Preston-Werner.
 

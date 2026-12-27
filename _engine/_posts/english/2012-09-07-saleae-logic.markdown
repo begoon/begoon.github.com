@@ -86,7 +86,7 @@ this device, says that for debugging a complicated digital circuit design it
 is crucial to be able to capture much more than one or two channels
 simultaneously.
 
-[Videos]: http://www.saleae.com/logic/videos
+[Videos]: https://web.archive.org/web/20120829041440/http://www.saleae.com/logic/videos
 
 As you have probably realised, I didn't return the device, but I had a
 complaint though. I wasn't able to capture on the highest frequency

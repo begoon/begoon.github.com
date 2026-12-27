@@ -21,7 +21,7 @@ categories:
 Сейчас у нас возможность задать Энтони несколько вопросов, в
 частности про С++.
 
-[Anthony Williams]: http://www.boost.org/users/people/anthony_williams.html
+[Anthony Williams]: https://web.archive.org/web/20120515094553/http://www.boost.org/users/people/anthony_williams.html
 
 **Предупреждение**: Данная статья является переводом с английского.
 Я не профессиональный переводчик, поэтому в тексте могут встречаться

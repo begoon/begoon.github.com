@@ -21,7 +21,7 @@ categories:
 [RTC]: http://jazz.net/projects/rational-team-concert
 [ClearCase]: http://en.wikipedia.org/wiki/IBM_Rational_ClearCase
 [p4patch]: http://code.google.com/p/p4patch/
-[p4 shelve]: http://www.perforce.com/perforce/doc.current/manuals/cmdref/shelve.html
+[p4 shelve]: https://web.archive.org/web/20110903232956/http://www.perforce.com/perforce/doc.current/manuals/cmdref/shelve.html
 
 Но что ни говори, для локальной работы, когда утопаешь в экспериментах, тестовых данных, временных копиях и т.д. - наличие распределенной системы типа git, hg, bazaar или fossil, когда можно плодить ветки по каждому чиху, сливать, удалять и т.д., реально упрощает жизнь.
 
@@ -29,7 +29,7 @@ categories:
 
 [p4-git][] - скрипт, которым локальные файлы, находящиеся под контролем Perforce, дополнительно можно взять под git.
 
-[p4-git]: http://kb.perforce.com/article/1417/git-p4
+[p4-git]: https://git-scm.com/docs/git-p4
 
 Я все настроил, как сказано. Теперь у меня в git есть ветка master, являющаяся зеркалом из репозитория Perforce, и пяток-десяток локальных веток, из которых я сливаю в master. Изменения, которые я внес через git, автоматически заливаются в Perforce командой `git p4 submit`. Комадной же `git p4 rebase` можно синхронизировать ветку master с ее оригиналом в Perforce.
 

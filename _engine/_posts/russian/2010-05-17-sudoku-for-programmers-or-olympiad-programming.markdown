@@ -30,7 +30,7 @@ categories:
 [Школа программиста]: http://acmp.ru/
 [Timus Online Judge]: http://acm.timus.ru/
 [UVa Online Judge]: http://uva.onlinejudge.org/
-[Codeforces]: http://codeforces.ru/
+[Codeforces]: https://codeforces.com/
 [TopCoder]: http://topcoder.com/tc
 
 В принципе, нет необходимости лазить по всем сайтам, так как каждый имеет изрядную тысячу и более задач, так что хватит решать не перерешать.

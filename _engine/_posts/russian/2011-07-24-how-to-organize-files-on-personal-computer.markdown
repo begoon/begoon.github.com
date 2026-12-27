@@ -76,7 +76,7 @@ categories:
 
 Кстати, в Mac OS Lion компания Apple [сделала функцию "залочки" файлов][Document model in Lion], которые не менялись некоторое время.
 
-[Document model in Lion]: http://arstechnica.com/apple/reviews/2011/07/mac-os-x-10-7.ars/7#document-model
+[Document model in Lion]: https://web.archive.org/web/20110806112250/http://arstechnica.com/apple/reviews/2011/07/mac-os-x-10-7.ars/7#document-model
 
 *Documents will also automatically be locked if they're not modified for a little while. The auto-lock time is configurable in the "Options…" screen of the Time Machine preference pane (of all places), with values from one day to one year. The default is two weeks.*
 

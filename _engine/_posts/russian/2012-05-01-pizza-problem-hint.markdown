@@ -16,7 +16,7 @@ categories:
 
 В итоге, я нашел вот эту страницу -- [Dividing The Plane][], где есть такое предложение:
 
-[Dividing The Plane]: http://www.jimloy.com/geometry/plane.htm
+[Dividing The Plane]: https://web.archive.org/web/20120429034951/http://www.jimloy.com/geometry/plane.htm
 
 > Let's say that we've got n lines (for some arbitrary n). And we add an n+1th line. That line goes through region-line-region-line-...-line-region. It went through n lines and n+1 regions (assuming that all of the lines intersect). For each region that it went through, it added a region (split that region into two regions).
 

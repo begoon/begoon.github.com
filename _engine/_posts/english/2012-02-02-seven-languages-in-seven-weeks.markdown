@@ -11,7 +11,7 @@ categories:
 ---
 I've finished accelerated reading of "[Seven languages in seven weeks][]" by Bruce Tate.
 
-[Seven languages in seven weeks]: http://pragprog.com/book/btlang/seven-languages-in-seven-weeks
+[Seven languages in seven weeks]: https://pragprog.com/titles/btlang/
 
 {% img /images/covers/english/7-languages-in-7-weeks-cover.jpg %}
 
@@ -33,7 +33,7 @@ The reviews of each chapter below are my subjective views two things at once: a 
 
 The Ruby chapter was quite useless for me because I thoughtfully read "[Programming Ruby 1.9][]", and have been hooked. Ruby is an amazing scripting language. Each time when programming in Ruby I feel so delighted similar to when I tried PHP first time after Perl.
 
-[Programming Ruby 1.9]: http://pragprog.com/book/ruby3/programming-ruby-1-9
+[Programming Ruby 1.9]: https://web.archive.org/web/20120126024907/http://pragprog.com/book/ruby3/programming-ruby-1-9
 
 Ruby's creator, [Yukihiro Matsumoto][], says in the interview, that if he could re-design Ruby today, he'd like to change the concept of multi-threading to [Actor][].
 

@@ -11,7 +11,7 @@ categories:
 В [интервью][Мое интервью] проекту "[OpenQuality][]" в сказал, что не имею особого пристрастия к конкретному языку. Важен проект, а не язык, на котором он реализуется.
 
 [Мое интервью]: /articles/openquality-interview/
-[OpenQuality]: http://openquality.ru/
+[OpenQuality]: https://web.archive.org/web/20101118073828/http://openquality.ru/
 
 А как насчет вопроса «а на каком языке вы наиболее продуктивны»?
 

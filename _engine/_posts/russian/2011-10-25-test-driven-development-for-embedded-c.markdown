@@ -16,7 +16,7 @@ categories:
 
 Ребята купили в офис "[Test Driven Development for Embedded C][]" от James W. Grenning.
 
-[Test Driven Development for Embedded C]: http://pragprog.com/book/jgade/test-driven-development-for-embedded-c
+[Test Driven Development for Embedded C]: https://pragprog.com/titles/jgade/
 
 {% img /images/covers/english/test-driven-development-for-embedded-c-cover.jpg %}
 

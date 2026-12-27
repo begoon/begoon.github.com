@@ -37,7 +37,7 @@ categories:
 а использует только выходной буфер.  Для minilzo требуется статический 
 буфер на 16Кб.
 
-[miniz]: http://code.google.com/p/miniz/
+[miniz]: https://github.com/richgel999/miniz
 [minilzo]: http://www.oberhumer.com/opensource/lzo/#minilzo
 
 P.S. Попробовал я еще [XZ Embedded][] (LZMA2).  Там, вроде по экспериментам

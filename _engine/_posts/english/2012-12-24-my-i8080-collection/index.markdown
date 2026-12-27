@@ -12,7 +12,7 @@ undocumented and partially documented features of this processor I decided to
 collect real chips from different manufacturers and examine them using the
 [8080 CPU Exerciser][].
 
-[8080 CPU Exerciser]: http://www.idb.me.uk/sunhillow/8080.html
+[8080 CPU Exerciser]: https://web.archive.org/web/20121009065250/http://www.idb.me.uk/sunhillow/8080.html
 
 At the moment I have 20 processors (from Intel, AMD, National Semiconductor,
 NEC, Samsung, Texas Instruments, and also manufactured in the Soviet Union and
