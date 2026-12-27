@@ -80,9 +80,11 @@ func TestAtomFeeds(t *testing.T) {
 		}
 	}
 	for _, language := range []string{"russian", "english"} {
-		prefix := ""
+		// English is the default home page, but the feeds keep their original
+		// addresses and IDs, so existing subscriptions are not affected.
+		prefix, home := "", "russian/"
 		if language == "english" {
-			prefix = "english/"
+			prefix, home = "english/", ""
 		}
 		filename := filepath.Join(SiteDir, prefix, "atom.xml")
 		output := render_page(load_page(filename))
@@ -113,7 +115,7 @@ func TestAtomFeeds(t *testing.T) {
 		}
 		if feed.ID != SiteHostID+"/"+prefix || len(feed.Links) != 2 ||
 			feed.Links[0].Rel != "self" || feed.Links[0].Href != FeedHost+"/"+prefix+"atom.xml" ||
-			feed.Links[1].Href != FeedHost+"/"+prefix {
+			feed.Links[1].Rel != "alternate" || feed.Links[1].Href != FeedHost+"/"+home {
 			t.Fatalf("incorrect feed identity or links: %+v", feed)
 		}
 		entry := feed.Entries[0]
