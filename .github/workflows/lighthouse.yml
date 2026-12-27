@@ -4,13 +4,12 @@ name: Lighthouse
 # on demand, and once a week. Reports are attached to the run as artifacts and
 # the category scores are summarized on the run page.
 #
-# GitHub Pages publishes the `refactor` branch, so a push there is a deployment.
-# The manual and scheduled triggers only work once this file is on the default
-# branch, which is how GitHub registers workflows.
+# GitHub Pages publishes the `master` branch, so a push there is a deployment.
+# The manual and scheduled triggers work because it is also the default branch.
 
 on:
   push:
-    branches: [refactor]
+    branches: [master]
   workflow_dispatch:
     inputs:
       urls:
