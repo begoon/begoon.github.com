@@ -27,8 +27,8 @@
   --hover: #eee;
   --footer: #666;
   --footer-link: #595f99;
-  --code-background: #eef;
-  --code-border: #ddd;
+  --code-background: #f6f5f1;
+  --code-border: #e2e0d8;
 }
 
 /* The background is pure black to match the background of the avatar. */
@@ -368,7 +368,7 @@ ul.posts span {
 }
 
 /*****************************************************************************/
-/* Dark mode: pictures, comments and code */
+/* Dark mode: pictures and comments */
 
 /* Drawings with a transparent background are made for white paper. */
 :root[data-theme="dark"] #post img {
@@ -383,20 +383,6 @@ ul.posts span {
 #disqus_thread {
   color-scheme: light;
 }
-
-:root[data-theme="dark"] .hljs,
-:root[data-theme="dark"] .hljs-subst { color: #c9d1d9; }
-:root[data-theme="dark"] :is(.hljs-doctag, .hljs-keyword, .hljs-meta .hljs-keyword, .hljs-template-tag, .hljs-template-variable, .hljs-type, .hljs-variable.language_) { color: #ff7b72; }
-:root[data-theme="dark"] :is(.hljs-title, .hljs-title.class_, .hljs-title.function_) { color: #d2a8ff; }
-:root[data-theme="dark"] :is(.hljs-attr, .hljs-attribute, .hljs-literal, .hljs-meta, .hljs-number, .hljs-operator, .hljs-selector-attr, .hljs-selector-class, .hljs-selector-id, .hljs-variable, .hljs-section) { color: #79c0ff; }
-:root[data-theme="dark"] :is(.hljs-regexp, .hljs-string, .hljs-meta .hljs-string) { color: #a5d6ff; }
-:root[data-theme="dark"] :is(.hljs-built_in, .hljs-symbol) { color: #ffa657; }
-:root[data-theme="dark"] :is(.hljs-code, .hljs-comment, .hljs-formula) { color: #8b949e; }
-:root[data-theme="dark"] :is(.hljs-name, .hljs-quote, .hljs-selector-pseudo, .hljs-selector-tag) { color: #7ee787; }
-:root[data-theme="dark"] .hljs-bullet { color: #f2cc60; }
-:root[data-theme="dark"] :is(.hljs-emphasis, .hljs-strong) { color: #c9d1d9; }
-:root[data-theme="dark"] .hljs-addition { color: #aff5b4; background-color: #033a16; }
-:root[data-theme="dark"] .hljs-deletion { color: #ffdcd7; background-color: #67060c; }
 
 /*****************************************************************************/
 /* Mobile */
