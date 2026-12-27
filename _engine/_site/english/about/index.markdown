@@ -6,7 +6,7 @@ title: "Me"
 ---
 Alexander Demin, a programmer.
 
-{% img /images/me.jpg %}
+{% img /images/me.png %}
 
 {% include social-links.html %}
 
