@@ -5,12 +5,20 @@ import vm from 'node:vm';
 import { test } from 'bun:test';
 
 function setup(value = '') {
-    const input = { value, placeholder: '', style: { visibility: '' } };
+    const calls: string[] = [];
+    const listeners: Record<string, (event: any) => void> = {};
+    const input = {
+        value, placeholder: '', style: { visibility: '' },
+        focus: () => calls.push('focus'), select: () => calls.push('select'),
+    };
     const posts = Array.from({ length: 3 }, () => ({ style: { display: '' } }));
     const context = vm.createContext({
         ri: { alpha: [1, 2], alphabet: [1], beta: [1, 3], гамма: [2] },
         nb_posts: 3,
         document: {
+            addEventListener(type: string, listener: (event: any) => void) {
+                listeners[type] = listener;
+            },
             getElementById(id: string) {
                 return id === 'search' ? input : posts[Number(id.slice(5)) - 1];
             },
@@ -18,7 +26,14 @@ function setup(value = '') {
     });
     vm.runInContext(fs.readFileSync(path.join(import.meta.dir, '_includes/search.js'), 'utf8'), context);
     return {
-        context, input,
+        context, input, calls,
+        press(event: object) {
+            let prevented = false;
+            listeners.keydown({
+                target: { tagName: 'BODY' }, preventDefault: () => { prevented = true; }, ...event,
+            });
+            return prevented;
+        },
         visible: () => posts.flatMap((post, i) => post.style.display === 'none' ? [] : [i + 1]),
     };
 }
@@ -62,4 +77,26 @@ test('a restored query is preserved and applied during initialization', () => {
     context.init_search('search');
     assert.equal(input.value, 'alpha');
     assert.deepEqual(visible(), [1, 2]);
+});
+
+test('"/" focuses the search and is not typed into it', () => {
+    for (const event of [{ key: '/' }, { key: '/', shiftKey: true }, { key: '.', code: 'Slash' }]) {
+        const { context, calls, press } = setup('alpha');
+        context.init_search('search');
+        assert.equal(press(event), true);
+        assert.deepEqual(calls, ['focus', 'select']);
+    }
+});
+
+test('other keys, shortcuts and typing in editable elements do not trigger the search', () => {
+    const { context, calls, press } = setup();
+    context.init_search('search');
+    const ignored = [
+        { key: 'a' }, { key: '.', code: 'Period' },
+        { key: '/', ctrlKey: true }, { key: '/', metaKey: true }, { key: '/', altKey: true },
+        { key: '/', target: { tagName: 'INPUT' } }, { key: '/', target: { tagName: 'TEXTAREA' } },
+        { key: '/', target: { tagName: 'DIV', isContentEditable: true } },
+    ];
+    for (const event of ignored) assert.equal(press(event), false, JSON.stringify(event));
+    assert.deepEqual(calls, []);
 });

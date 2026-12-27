@@ -13,4 +13,4 @@
         window.addEventListener('load', async_load, false);
 })
 
-("russian", "3d5ab61226b75df5535a740d11697619bf82a3256d814db168a2d98c68f8174a");
+("russian", "45ff0ffd32e8458d14e1100329c7d6be84831a254dae125c24d5d2b434a84907");

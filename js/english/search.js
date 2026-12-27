@@ -6310,6 +6310,22 @@ function init_search(caption) {
   search_obj.placeholder = caption
   filter(search_obj.value)
   search_obj.style.visibility = "visible"
+  document.addEventListener("keydown", focus_search)
+}
+
+// Pressing "/" outside of an editable element moves the focus to the search.
+function focus_search(event) {
+  if (event.defaultPrevented || event.isComposing) return
+  if (event.ctrlKey || event.altKey || event.metaKey) return
+  // On the Russian PC layout the "/" key types ".".
+  var slash = event.key == "/" || (event.code == "Slash" && event.key == ".")
+  if (!slash) return
+  var target = event.target
+  if (target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName)) return
+  event.preventDefault()
+  var search_obj = search_object()
+  search_obj.focus()
+  search_obj.select()
 }
 
 function search_object() {
