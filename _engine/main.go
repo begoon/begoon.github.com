@@ -733,6 +733,12 @@ func process_post(filename string) {
 		p["disqus_shortname"] = m[1]
 		p["disqus_identifier"] = p["blogspot"]
 		p["disqus_url"] = p["blogspot_url"]
+
+		// This blog is closed for visitors, so posts don't link to the original.
+		// The attribute itself is still needed to find the comments.
+		if m[1] == "meta-coding" {
+			delete(p, "blogspot_url")
+		}
 	}
 
 	// Keep the existing thread identifier and forum; only upgrade the page URL.

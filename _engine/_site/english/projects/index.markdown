@@ -43,10 +43,6 @@ Most of my projects are available at [GitHub][]. The projects listed below are h
 * [Erlang][erl-tcpspy]
 * [Go][go-tcpspy]
 
-## Blogs
-
-* [Programming DIY][], a blog about programming (frozen after migration to this site).
-
 [nxtbtrc]: https://demin.ws/nxt/bluetooth/
 [Lego NXT remote control via bluetooth]: /blog/english/2009/10/05/lego-nxt-remote-control-via-bluetooth/
 [NXT Brick remote control over Bluetooth]: /projects/lego/nxt/bluetooth/
@@ -54,8 +50,6 @@ Most of my projects are available at [GitHub][]. The projects listed below are h
 [luascript]: http://code.google.com/p/luascript
 [p4patch]: http://code.google.com/p/p4patch
 [Biometrical identification system Handscan]: https://demin.ws/handscan
-
-[Programming DIY]: http://meta-coding.blogspot.com
 
 [py-tcpspy]: https://github.com/begoon/py-tcpspy
 [erl-tcpspy]: https://github.com/begoon/erl-tcpspy
