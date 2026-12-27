@@ -5,16 +5,15 @@
 The console Snake game
 ======================
 
-This code is not mine, I grabbed it from [itblogs][]. I cleaned up the code
+This code is not mine, I grabbed it from itblogs.org. I cleaned up the code
 a little bit, removed switching the console background color and added code
 for Linux/OSX.
 
-[itblogs]: http://itblogs.org/c-konsolnaya-zmejka/
+Agreed, the game is trivial, but I just liked it. Also, I tried [asciinema][]
+(called ascii.io back then) recording an asciicast, so you can evaluate
+gameplay - https://asciinema.org/a/1715.
 
-Agreed, the game is trivial, but I just liked it. Also, I tried [ascii.io][]
-recording an asciicast, so you can evaluate gameplay - http://ascii.io/a/1715.
-
-[ascii.io]: http://ascii.io/
+[asciinema]: https://asciinema.org/
 
 [The source][] is available at GitHub'е, but you can simply grab it below.
 
