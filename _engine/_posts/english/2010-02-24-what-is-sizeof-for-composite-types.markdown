@@ -3,6 +3,7 @@ layout: post
 title: "What is sizeof for composite types"
 language: english
 date: 2010-02-24 00:00
+translation: 2010-02-24-meaning-of-sizeof
 comments: true
 blogspot: http://meta-coding.blogspot.com/2010/02/sizeof-for-composite-types.html
 categories: 

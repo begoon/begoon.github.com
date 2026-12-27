@@ -3,6 +3,7 @@ layout: post
 title: "Pointer cast bug in Codegear (Borland) C++ compiler"
 language: english
 date: 2009-09-12 01:00
+translation: 2009-09-12-codegear-borland-compiler-bug-when-casting-pointers
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/09/pointer-cast-bug-in-codegear-borland-c.html
 categories: 

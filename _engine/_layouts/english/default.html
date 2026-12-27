@@ -8,6 +8,7 @@
 {{if .Page.description}}<meta name="description" content="{{html .Page.description}}" />{{end}}
    <link href="/favicon.png" rel="icon" />
    {{include "google_analytics.html"}}
+{{include "theme.html"}}
    <link rel="stylesheet" href="/css/screen.css?v={{asset_version "css/screen.css"}}" type="text/css" media="screen, projection" />
 {{include "highlight.html"}}
    <link rel="alternate" title="{{include "english/title.html"}}" href="/english/atom.xml" type="application/atom+xml">
@@ -22,7 +23,9 @@
     <a href="/english/interview/">interview</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/english/articles/">articles</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/english/about/">about</a>
-    <span class="extra">&raquo;&nbsp;<a href="/russian/" aria-label="По-русски"><span class="language-full">по-русски</span><span class="language-short">рус</span></a></span>
+    <span class="extra"><span class="language-full">&raquo;&nbsp;</span><a href="{{with .Page.translation_url}}{{.}}{{else}}/russian/{{end}}" aria-label="По-русски"><span class="language-full">по-русски</span><span class="language-short">рус</span></a>
+    <button id="theme" class="theme" type="button" onclick="toggle_theme()" title="Switch between light and dark" aria-label="Switch between light and dark">&#9680;&#xFE0E;</button>
+    </span>
   </div>
 
   <main id="home">

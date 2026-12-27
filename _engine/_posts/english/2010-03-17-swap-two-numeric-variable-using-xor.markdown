@@ -3,6 +3,7 @@ layout: post
 title: "Swap two numeric variables using XOR"
 language: english
 date: 2010-03-17 00:00
+translation: 2010-03-17-exchange-two-variable-by-xor
 comments: true
 blogspot: http://meta-coding.blogspot.com/2010/03/swap-two-numeric-variables-using-xor.html
 categories: 

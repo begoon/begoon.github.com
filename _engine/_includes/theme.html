@@ -1,0 +1,21 @@
+<script>
+  // Runs before the page is painted, so a dark page never flashes white.
+  function apply_theme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+  }
+  function toggle_theme() {
+    var dark = document.documentElement.getAttribute('data-theme') == 'dark';
+    var theme = dark ? 'light' : 'dark';
+    apply_theme(theme);
+    try { localStorage.setItem('theme', theme); } catch (e) {}
+    // Disqus picks its colours only when it loads.
+    if (window.DISQUS) DISQUS.reset({ reload: true });
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    if (saved != 'dark' && saved != 'light')
+      saved = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    apply_theme(saved);
+  }());
+</script>

@@ -15,7 +15,29 @@
   gtag('config', 'G-VVN1S5N9GH');
 </script>
 
-   <link rel="stylesheet" href="/css/screen.css?v=3a16159227232346ae679ac98732631ec192c052656713ac26c208ada698a250" type="text/css" media="screen, projection" />
+<script>
+  // Runs before the page is painted, so a dark page never flashes white.
+  function apply_theme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+  }
+  function toggle_theme() {
+    var dark = document.documentElement.getAttribute('data-theme') == 'dark';
+    var theme = dark ? 'light' : 'dark';
+    apply_theme(theme);
+    try { localStorage.setItem('theme', theme); } catch (e) {}
+    // Disqus picks its colours only when it loads.
+    if (window.DISQUS) DISQUS.reset({ reload: true });
+  }
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem('theme'); } catch (e) {}
+    if (saved != 'dark' && saved != 'light')
+      saved = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    apply_theme(saved);
+  }());
+</script>
+
+   <link rel="stylesheet" href="/css/screen.css?v=c44e4b55a55c0e63996f7009bd280f1e741856d4f98ef8de72440cadda639676" type="text/css" media="screen, projection" />
 
    <link rel="stylesheet" href="/css/highlight.css" />
    <script defer src="/common/highlight/highlight.min.js"></script>
@@ -37,7 +59,9 @@
     <a href="/interview/">интервью</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/articles/">статьи</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/about/">автор</a>
-    <span class="extra">&raquo;&nbsp;<a href="/" aria-label="English"><span class="language-full">english</span><span class="language-short">eng</span></a></span>
+    <span class="extra"><span class="language-full">&raquo;&nbsp;</span><a href="/blog/english/2012/04/12/macro-for-unused-parameters/" aria-label="English"><span class="language-full">english</span><span class="language-short">eng</span></a>
+    <button id="theme" class="theme" type="button" onclick="toggle_theme()" title="Светлая или тёмная тема" aria-label="Светлая или тёмная тема">&#9680;&#xFE0E;</button>
+    </span>
   </div>
 
   <main id="home">

@@ -3,6 +3,7 @@ layout: post
 title: "It is worth to use STL string?"
 language: english
 date: 2009-08-15 00:00
+translation: 2009-08-04-is-it-good-to-use-std-string
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/08/is-it-good-to-use-stdstring.html
 categories: 

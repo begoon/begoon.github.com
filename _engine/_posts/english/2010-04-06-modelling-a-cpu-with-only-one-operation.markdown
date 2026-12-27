@@ -3,6 +3,7 @@ layout: post
 title: "Modelling a CPU with only one operation"
 language: english
 date: 2010-04-06 00:00
+translation: 2010-03-26-one-command-cpu
 comments: true
 blogspot: http://meta-coding.blogspot.com/2010/04/cpu-executing-just-one-operation.html
 categories: 

@@ -6,7 +6,7 @@ title: "Я"
 ---
 Александр Дëмин, программист.
 
-{% img /images/me.png %}
+<p><img class="light-only" src="/images/me.png" width="99" height="100" alt="Александр Дёмин" /><img class="dark-only" src="/images/me-dark.png" width="99" height="100" alt="Александр Дёмин" /></p>
 
 {% include social-links.html %}
 

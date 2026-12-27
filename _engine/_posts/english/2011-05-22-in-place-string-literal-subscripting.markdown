@@ -3,6 +3,7 @@ layout: post
 title: "In-place string literal subscripting"
 language: english
 date: 2011-05-22 00:00
+translation: 2011-05-22-unusual-indexing-on-string-constant
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/05/in-place-string-literal-subscripting.html
 categories: 

@@ -3,6 +3,7 @@ layout: post
 title: 'Walter Isaacson, "Steve Jobs: The Exclusive Biography"'
 language: english
 date: 2011-12-27 00:00
+translation: 2011-12-27-steve-jobs-biography
 comments: true
 blogspot: http://easy-coding.blogspot.com/2011/12/steve-jobs-exclusive-biography-english.html
 categories: 

@@ -3,6 +3,7 @@ layout: post
 title: "What is faster on Sieve of Eratosthenes: Go, C or C++?"
 language: english
 date: 2010-03-06 00:00
+translation: 2010-03-06-what-is-faster-on-eratosthenes-seive-go-c-cpp
 comments: true
 blogspot: http://meta-coding.blogspot.com/2010/03/what-is-faster-on-sieve-of-eratosthenes.html
 categories: 

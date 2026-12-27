@@ -3,6 +3,7 @@ layout: post
 title: 'Peter Seibel, "Coders at Work"'
 language: english
 date: 2009-12-15 00:00
+translation: 2009-12-15-coder-at-work
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/12/peter-seibel-coders-at-work.html
 categories: 

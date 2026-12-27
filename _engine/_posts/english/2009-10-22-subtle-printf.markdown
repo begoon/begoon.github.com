@@ -3,6 +3,7 @@ layout: post
 title: "Subtle printf()"
 language: english
 date: 2009-10-22 00:00
+translation: 2009-10-22-cunning-printf
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/10/subtle-printf.html
 categories: 

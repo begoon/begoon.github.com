@@ -8,6 +8,7 @@
 {{if .Page.description}}<meta name="description" content="{{html .Page.description}}" />{{end}}
    <link href="/favicon.png" rel="icon" />
    {{include "google_analytics.html"}}
+{{include "theme.html"}}
    <link rel="stylesheet" href="/css/screen.css?v={{asset_version "css/screen.css"}}" type="text/css" media="screen, projection" />
 {{include "highlight.html"}}
    <link rel="alternate" title="{{include "russian/title.html"}}" href="/atom.xml" type="application/atom+xml">
@@ -22,7 +23,9 @@
     <a href="/interview/">интервью</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/articles/">статьи</a> <span class="menu-separator" aria-hidden="true">&bull;</span>
     <a href="/about/">автор</a>
-    <span class="extra">&raquo;&nbsp;<a href="/" aria-label="English"><span class="language-full">english</span><span class="language-short">eng</span></a></span>
+    <span class="extra"><span class="language-full">&raquo;&nbsp;</span><a href="{{with .Page.translation_url}}{{.}}{{else}}/{{end}}" aria-label="English"><span class="language-full">english</span><span class="language-short">eng</span></a>
+    <button id="theme" class="theme" type="button" onclick="toggle_theme()" title="Светлая или тёмная тема" aria-label="Светлая или тёмная тема">&#9680;&#xFE0E;</button>
+    </span>
   </div>
 
   <main id="home">

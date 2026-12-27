@@ -60,6 +60,9 @@ var (
 
 	index_js = make(map[string]string)
 
+	// This map links the URL of each post to the URL of its translation.
+	translations = make(map[string]string)
+
 	no_binaries *bool = flag.Bool("no-binaries", false, "don't publish binaries")
 	logging     *bool = flag.Bool("logging", false, "log to 'trace.log'")
 
@@ -545,6 +548,121 @@ func pause() string {
 	return s
 }
 
+func post_url(language, date, slug string) string {
+	return "/" + strings.Join([]string{
+		BlogPrefix, language, strings.Replace(date, "-", "/", -1), slug,
+	}, "/") + "/"
+}
+
+type PostName struct{ language, date, slug string }
+
+func (n PostName) url() string { return post_url(n.language, n.date, n.slug) }
+
+// This function pairs posts with their translations. Posts are paired by the
+// "translation" attribute, which is the source name of the other post without
+// the extension ("2009-10-22-cunning-printf"), or by having the same slug.
+// The attribute is needed in one of the two posts only.
+func pair_translations(names []PostName, attributes map[PostName]string) (map[string]string, error) {
+	pairs := make(map[string]string)
+	link := func(a, b PostName) error {
+		if pairs[a.url()] != "" || pairs[b.url()] != "" {
+			return fmt.Errorf("more than one translation of [%s] or [%s]", a.url(), b.url())
+		}
+		pairs[a.url()], pairs[b.url()] = b.url(), a.url()
+		return nil
+	}
+	for _, a := range names {
+		target := attributes[a]
+		if target == "" {
+			continue
+		}
+		found := false
+		for _, b := range names {
+			if b.language == a.language || b.date+"-"+b.slug != target {
+				continue
+			}
+			found = true
+			if pairs[a.url()] == b.url() {
+				break
+			}
+			if err := link(a, b); err != nil {
+				return nil, err
+			}
+		}
+		if !found {
+			return nil, fmt.Errorf("unknown translation [%s] of [%s]", target, a.url())
+		}
+	}
+	by_slug := make(map[string][]PostName)
+	for _, name := range names {
+		if pairs[name.url()] == "" {
+			by_slug[name.slug] = append(by_slug[name.slug], name)
+		}
+	}
+	for _, same := range by_slug {
+		if len(same) == 2 && same[0].language != same[1].language {
+			if err := link(same[0], same[1]); err != nil {
+				return nil, err
+			}
+		}
+	}
+	return pairs, nil
+}
+
+func find_translations() {
+	names := make([]PostName, 0)
+	attributes := make(map[PostName]string)
+	callback := func(path string, info os.FileInfo, err error) error {
+		if info == nil || info.IsDir() {
+			return err
+		}
+		m := PostNameRE.FindStringSubmatch(path)
+		if m == nil {
+			m = PostNameREv2.FindStringSubmatch(path)
+		}
+		if m == nil {
+			return err
+		}
+		p := load_page(path)
+		if p["draft"] == "yes" {
+			return err
+		}
+		name := PostName{p["language"], m[1], m[5]}
+		names = append(names, name)
+		attributes[name] = p["translation"]
+		return err
+	}
+	if err := filepath.Walk(PostsDir, callback); err != nil {
+		die("Walking through posts failed, error %#v", err)
+	}
+	pairs, err := pair_translations(names, attributes)
+	if err != nil {
+		die("Unable to pair translations: %v", err)
+	}
+	translations = pairs
+}
+
+// This function returns the URL of the other language version of a site page.
+// The English pages mirror the Russian ones under "/english/". An empty string
+// means there is no such page, and the layout then links to the home page.
+func site_translation(filename string) string {
+	dir, err := filepath.Rel(SiteDir, filepath.Dir(filename))
+	english := "english" + slash
+	if err != nil || dir == "." || dir == "russian" || dir == "english" {
+		return ""
+	}
+	other := english + dir
+	if strings.HasPrefix(dir, english) {
+		other = dir[len(english):]
+	}
+	for _, name := range []string{"index.markdown", "index.html"} {
+		if _, err := os.Stat(filepath.Join(SiteDir, other, name)); err == nil {
+			return "/" + filepath.ToSlash(other) + "/"
+		}
+	}
+	return ""
+}
+
 func process_post(filename string) {
 	trace("$ Processing post [%s]", filename)
 	m := PostNameRE.FindStringSubmatch(filename)
@@ -571,9 +689,8 @@ func process_post(filename string) {
 		p["v2"] = "yes"
 	}
 
-	p["url"] = "/" + strings.Join([]string{
-		BlogPrefix, p["language"], p["year"], p["month"], p["day"], p["slug"],
-	}, "/") + "/"
+	p["url"] = post_url(p["language"], p["date_only"], p["slug"])
+	p["translation_url"] = translations[p["url"]]
 
 	if p["layout"] == "none" {
 		die("'layout' attribute can't be 'none'")
@@ -720,6 +837,7 @@ func process_posts() {
 func process_parsable_file(filename string) {
 	trace(". Parsing [%s]\n", filename)
 	p := load_page(filename)
+	p["translation_url"] = site_translation(filename)
 	if filepath.Ext(filename) == ".markdown" {
 		p["content"] = markup(p["content"])
 		filename = strings.Replace(filename, ".markdown", ".html", -1)
@@ -898,6 +1016,7 @@ func main() {
 	}
 
 	started := time.Now()
+	find_translations()
 	process_posts()
 	build_index()
 	process_site()

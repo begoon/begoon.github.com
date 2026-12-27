@@ -3,6 +3,7 @@ layout: post
 title: "strcpy() on overlapped strings"
 language: english
 date: 2011-07-14 00:00
+translation: 2011-07-14-strcpy-for-intersecting-strings
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/07/overlapped-strcpy.html
 categories: 

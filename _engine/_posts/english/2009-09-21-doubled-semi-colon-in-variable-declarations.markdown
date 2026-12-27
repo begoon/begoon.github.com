@@ -3,6 +3,7 @@ layout: post
 title: "Doubled semi-colon in variable declarations"
 language: english
 date: 2009-09-21 00:00
+translation: 2009-09-21-doubled-semicolon-in-variables-declaration
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/09/double-semi-column-in-variable.html
 categories: 

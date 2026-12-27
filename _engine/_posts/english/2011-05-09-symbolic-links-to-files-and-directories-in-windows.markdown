@@ -3,6 +3,7 @@ layout: post
 title: "Symbolic links to files and directories in Windows"
 language: english
 date: 2011-05-09 00:00
+translation: 2011-05-09-links-to-files-and-folder-in-windows
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/05/links-to-files-and-directories-in.html
 categories: 

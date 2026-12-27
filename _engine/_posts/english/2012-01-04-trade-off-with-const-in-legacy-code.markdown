@@ -3,6 +3,7 @@ layout: post
 title: "Trade-off with const in legacy code"
 language: english
 date: 2012-01-04 00:00
+translation: 2012-01-04-whether-to-enforce-const-in-legacy-code
 comments: true
 blogspot: http://easy-coding.blogspot.com/2012/01/trade-off-with-const-in-legacy-code-english.html
 categories: 

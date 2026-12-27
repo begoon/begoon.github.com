@@ -3,6 +3,7 @@ layout: post
 title: "Process exit code after crash"
 language: english
 date: 2011-04-06 00:00
+translation: 2011-04-06-process-exit-code-on-crash
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/04/process-exit-code-after-crash.html
 categories: 

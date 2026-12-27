@@ -3,6 +3,7 @@ layout: post
 title: "One-command NORCPU program hacking challenge: analysis and solutions"
 language: english
 date: 2011-02-16 00:00
+translation: 2011-02-16-norcpu-hack-me-challenge-analysis
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/02/one-command-norcpu-program-hacking.html
 categories: 

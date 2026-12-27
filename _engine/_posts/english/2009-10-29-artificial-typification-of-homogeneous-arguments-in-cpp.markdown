@@ -3,6 +3,7 @@ layout: post
 title: "Artificial typification of homogeneous arguments in C++"
 language: english
 date: 2009-10-29 01:00
+translation: 2009-10-29-artificial-classification-of-homogeneous-parameters
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/10/artificial-typification-of-homogeneous.html
 categories: 

@@ -3,6 +3,7 @@ layout: post
 title: "Safer sizeof for arrays in C++"
 language: english
 date: 2011-05-24 00:00
+translation: 2011-05-24-safe-sizeof-for-arrays-in-cpp
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/05/safer-sizeof-for-arrays-in-c.html
 categories: 

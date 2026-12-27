@@ -275,3 +275,44 @@ func TestPageDescriptionAndMain(t *testing.T) {
 		}
 	}
 }
+
+func TestPairTranslations(t *testing.T) {
+	en := PostName{"english", "2009-10-22", "subtle-printf"}
+	ru := PostName{"russian", "2009-10-22", "cunning-printf"}
+	en_same := PostName{"english", "2010-05-12", "floating-point"}
+	ru_same := PostName{"russian", "2010-05-15", "floating-point"}
+	alone := PostName{"english", "2012-07-11", "raspberry-pi-arrived"}
+	names := []PostName{en, ru, en_same, ru_same, alone}
+
+	pairs, err := pair_translations(names, map[PostName]string{en: "2009-10-22-cunning-printf"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(pairs) != 4 || pairs[en.url()] != "/blog/russian/2009/10/22/cunning-printf/" ||
+		pairs[ru.url()] != en.url() || pairs[en_same.url()] != ru_same.url() ||
+		pairs[ru_same.url()] != en_same.url() {
+		t.Fatalf("incorrect pairs: %v", pairs)
+	}
+	if _, err := pair_translations(names, map[PostName]string{en: "2009-10-22-typo"}); err == nil {
+		t.Fatal("unknown translation was accepted")
+	}
+	if _, err := pair_translations(names, map[PostName]string{
+		en: "2009-10-22-cunning-printf", alone: "2009-10-22-cunning-printf",
+	}); err == nil {
+		t.Fatal("two translations of one post were accepted")
+	}
+}
+
+func TestSiteTranslation(t *testing.T) {
+	for filename, want := range map[string]string{
+		"_site/index.html":                                "",
+		"_site/russian/index.html":                        "",
+		"_site/about/index.markdown":                      "/english/about/",
+		"_site/english/about/index.markdown":              "/about/",
+		"_site/articles/openquality-interview/index.html": "",
+	} {
+		if got := site_translation(filename); got != want {
+			t.Errorf("%s: got %q, want %q", filename, got, want)
+		}
+	}
+}

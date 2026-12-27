@@ -3,6 +3,7 @@ layout: post
 title: "const T* vs T const*"
 language: english
 date: 2009-09-30 00:00
+translation: 2009-09-30-const-t-or-t-const
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/09/const-t-vs-t-const.html
 categories: 

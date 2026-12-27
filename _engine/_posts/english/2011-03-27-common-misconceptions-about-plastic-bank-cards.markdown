@@ -3,6 +3,7 @@ layout: post
 title: "Common misconceptions about plastic bank cards"
 language: english
 date: 2011-03-27 00:00
+translation: 2010-01-26-common-misconceptions-about-bank-cards
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/03/common-misconceptions-about-plastic.html
 categories: 

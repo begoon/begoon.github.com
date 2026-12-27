@@ -334,6 +334,7 @@ ri["asablo"]=[82]
 ri["ascii"]=[109]
 ri["asciicast"]=[109]
 ri["asciiio"]=[109]
+ri["asciinema"]=[109]
 ri["ashley"]=[102]
 ri["ask"]=[17,27,59,6,70,80,85,88,92]
 ri["asked"]=[107,2,27,45,53,70,92]
@@ -428,7 +429,7 @@ ri["axis"]=[107]
 ri["baa"]=[91]
 ri["babe"]=[91]
 ri["bachelor"]=[70]
-ri["back"]=[101,102,105,107,108,110,112,113,115,117,15,16,17,2,22,27,36,38,42,45,48,53,59,6,65,68,70,74,76,77,78,85,86,87,9,92,93,96,98]
+ri["back"]=[101,102,105,107,108,109,110,112,113,115,117,15,16,17,2,22,27,36,38,42,45,48,53,59,6,65,68,70,74,76,77,78,85,86,87,9,92,93,96,98]
 ri["backed"]=[108]
 ri["backend"]=[7,80]
 ri["background"]=[109,43,45,6,72,85,92]
@@ -728,7 +729,7 @@ ri["calculator"]=[70,88,92]
 ri["calculus"]=[92]
 ri["call"]=[101,106,107,114,115,22,24,26,27,3,53,59,6,69,70,80,85,92]
 ri["callback"]=[53]
-ri["called"]=[10,100,103,104,105,106,107,108,11,113,15,2,3,32,41,45,53,57,68,70,71,72,76,78,80,84,85,92,93,94,95]
+ri["called"]=[10,100,103,104,105,106,107,108,109,11,113,15,2,3,32,41,45,53,57,68,70,71,72,76,78,80,84,85,92,93,94,95]
 ri["caller"]=[45,50,70]
 ri["calli"]=[26]
 ri["calling"]=[115,13,3,70]
@@ -5617,7 +5618,7 @@ ri["them"]=[100,105,107,110,113,15,16,17,22,27,3,32,36,43,44,53,6,64,7,70,72,73,
 ri["theme"]=[16,53]
 ri["themes"]=[53]
 ri["themselves"]=[27]
-ri["then"]=[100,101,102,103,105,107,11,112,115,15,20,22,26,27,28,38,42,45,49,53,55,59,6,66,7,70,72,75,76,78,80,84,85,86,92,96,97,98]
+ri["then"]=[100,101,102,103,105,107,109,11,112,115,15,20,22,26,27,28,38,42,45,49,53,55,59,6,66,7,70,72,75,76,78,80,84,85,86,92,96,97,98]
 ri["theorem"]=[49]
 ri["theorems"]=[92]
 ri["theoretical"]=[90,92]
@@ -6310,22 +6311,61 @@ function init_search(caption) {
   search_obj.placeholder = caption
   filter(search_obj.value)
   search_obj.style.visibility = "visible"
-  document.addEventListener("keydown", focus_search)
+  document.addEventListener("keydown", handle_key)
 }
 
-// Pressing "/" outside of an editable element moves the focus to the search.
-function focus_search(event) {
+// Keyboard control of the home page:
+//   "/"      focus the search
+//   j, k     next and previous post
+//   Enter    open the selected post, or go from the search to its first result
+//   Esc      clear the search
+function handle_key(event) {
   if (event.defaultPrevented || event.isComposing) return
   if (event.ctrlKey || event.altKey || event.metaKey) return
-  // On the Russian PC layout the "/" key types ".".
-  var slash = event.key == "/" || (event.code == "Slash" && event.key == ".")
-  if (!slash) return
-  var target = event.target
-  if (target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName)) return
-  event.preventDefault()
   var search_obj = search_object()
-  search_obj.focus()
-  search_obj.select()
+  var key = event.key
+  var in_search = event.target == search_obj
+
+  if (key == "Escape" && (in_search || search_obj.value)) {
+    search_obj.value = ""
+    filter("")
+    search_obj.blur()
+  } else if (key == "Enter" && in_search) {
+    select_post(1)
+  } else if (is_editable(event.target)) {
+    return
+  } else if (key == "/" || (event.code == "Slash" && key == ".")) {
+    // On the Russian PC layout the "/" key types ".".
+    search_obj.focus()
+    search_obj.select()
+  } else if (key == "j" || key == "\u043e") { // The same key in Russian.
+    select_post(1)
+  } else if (key == "k" || key == "\u043b") {
+    select_post(-1)
+  } else {
+    return
+  }
+  event.preventDefault()
+}
+
+function is_editable(target) {
+  return target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName)
+}
+
+// Moves the focus to the next (1) or the previous (-1) visible post. The focus
+// is the selection, so the browser scrolls to the post and opens it by Enter.
+function select_post(step) {
+  var links = []
+  var current = -1
+  for (var i = nb_posts; i >= 1; --i) {
+    var post = document.getElementById("post_" + i)
+    if (post == null || post.style.display == "none") continue
+    var link = post.querySelector("a")
+    if (link == document.activeElement) current = links.length
+    links[links.length] = link
+  }
+  var next = current < 0 ? 0 : current + step
+  if (next >= 0 && next < links.length) links[next].focus()
 }
 
 function search_object() {

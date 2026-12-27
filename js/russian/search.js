@@ -216,6 +216,7 @@ ri["articles"]=[139,140,149,15,262,264,29,294]
 ri["ascii"]=[283,288]
 ri["asciicast"]=[283]
 ri["asciiio"]=[283]
+ri["asciinema"]=[283]
 ri["ashley"]=[275]
 ri["ask"]=[96]
 ri["asl"]=[276]
@@ -11625,7 +11626,7 @@ ri["называет"]=[280]
 ri["называется"]=[125,13,143,156,183,206,238,24,247,250,262,276,277,279,37,39,57,60,93,96]
 ri["называлась"]=[16,227]
 ri["называлось"]=[261]
-ri["назывался"]=[243]
+ri["назывался"]=[243,283]
 ri["называть"]=[138,234,269,85]
 ri["называю"]=[237]
 ri["называют"]=[13,234,278,85,96]
@@ -20343,7 +20344,7 @@ ri["товарищами"]=[237]
 ri["товарищей"]=[107]
 ri["товарищем"]=[237]
 ri["товарищи"]=[243]
-ri["тогда"]=[144,192,20,215,216,237,24,243,244,247,249,251,259,261,263,274,276,278,28,284,286,289,29,3,30,33,37,4,48,50,56,65,66,92]
+ri["тогда"]=[144,192,20,215,216,237,24,243,244,247,249,251,259,261,263,274,276,278,28,283,284,286,289,29,3,30,33,37,4,48,50,56,65,66,92]
 ri["того"]=[1,108,109,113,115,116,125,128,14,144,146,147,149,150,153,155,156,162,166,190,199,2,203,216,218,236,237,242,243,244,246,247,248,249,25,251,254,259,262,273,275,278,280,287,288,289,290,291,31,39,4,41,43,44,58,63,67,8,85,86,93,96,97,99]
 ri["тоже"]=[110,133,135,147,149,15,155,156,158,16,170,173,18,195,2,207,208,216,227,229,235,237,238,24,241,242,243,244,247,248,249,25,251,254,259,266,271,272,273,276,28,280,29,291,34,4,41,46,47,53,54,6,60,66,67,7,8,83,89,90,92,96,97,99]
 ri["той"]=[140,15,163,165,183,237,242,255,271,282,36,57,89]
@@ -22460,22 +22461,61 @@ function init_search(caption) {
   search_obj.placeholder = caption
   filter(search_obj.value)
   search_obj.style.visibility = "visible"
-  document.addEventListener("keydown", focus_search)
+  document.addEventListener("keydown", handle_key)
 }
 
-// Pressing "/" outside of an editable element moves the focus to the search.
-function focus_search(event) {
+// Keyboard control of the home page:
+//   "/"      focus the search
+//   j, k     next and previous post
+//   Enter    open the selected post, or go from the search to its first result
+//   Esc      clear the search
+function handle_key(event) {
   if (event.defaultPrevented || event.isComposing) return
   if (event.ctrlKey || event.altKey || event.metaKey) return
-  // On the Russian PC layout the "/" key types ".".
-  var slash = event.key == "/" || (event.code == "Slash" && event.key == ".")
-  if (!slash) return
-  var target = event.target
-  if (target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName)) return
-  event.preventDefault()
   var search_obj = search_object()
-  search_obj.focus()
-  search_obj.select()
+  var key = event.key
+  var in_search = event.target == search_obj
+
+  if (key == "Escape" && (in_search || search_obj.value)) {
+    search_obj.value = ""
+    filter("")
+    search_obj.blur()
+  } else if (key == "Enter" && in_search) {
+    select_post(1)
+  } else if (is_editable(event.target)) {
+    return
+  } else if (key == "/" || (event.code == "Slash" && key == ".")) {
+    // On the Russian PC layout the "/" key types ".".
+    search_obj.focus()
+    search_obj.select()
+  } else if (key == "j" || key == "\u043e") { // The same key in Russian.
+    select_post(1)
+  } else if (key == "k" || key == "\u043b") {
+    select_post(-1)
+  } else {
+    return
+  }
+  event.preventDefault()
+}
+
+function is_editable(target) {
+  return target.isContentEditable || /^(input|textarea|select)$/i.test(target.tagName)
+}
+
+// Moves the focus to the next (1) or the previous (-1) visible post. The focus
+// is the selection, so the browser scrolls to the post and opens it by Enter.
+function select_post(step) {
+  var links = []
+  var current = -1
+  for (var i = nb_posts; i >= 1; --i) {
+    var post = document.getElementById("post_" + i)
+    if (post == null || post.style.display == "none") continue
+    var link = post.querySelector("a")
+    if (link == document.activeElement) current = links.length
+    links[links.length] = link
+  }
+  var next = current < 0 ? 0 : current + step
+  if (next >= 0 && next < links.length) links[next].focus()
 }
 
 function search_object() {

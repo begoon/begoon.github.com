@@ -3,6 +3,7 @@ layout: post
 title: "Naming convension for getters and setters in C++"
 language: english
 date: 2010-11-09 00:00
+translation: 2010-11-09-how-to-name-getters-and-setters
 comments: true
 blogspot: http://meta-coding.blogspot.com/2010/11/getter-and-setter-naming-in-c.html
 categories: 

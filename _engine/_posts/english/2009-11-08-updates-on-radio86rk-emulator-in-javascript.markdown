@@ -3,6 +3,7 @@ layout: post
 title: "Updates on Radio-86RK emulator in JavaScript"
 language: english
 date: 2009-11-08 00:00
+translation: 2009-11-08-radio86rk-emulator-in-javascript-updates
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/11/updates-on-radio-86rk-emulator-in.html
 categories: 

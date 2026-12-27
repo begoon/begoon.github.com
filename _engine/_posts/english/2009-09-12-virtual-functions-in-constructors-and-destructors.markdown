@@ -3,6 +3,7 @@ layout: post
 title: "Virtual functions in constructors and destructors"
 language: english
 date: 2009-09-12 00:00
+translation: 2009-09-10-virtual-functions-in-constructor-and-destructor
 comments: true
 blogspot: http://meta-coding.blogspot.com/2009/09/virtual-functions-in-constructors-and.html
 categories: 

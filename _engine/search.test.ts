@@ -9,13 +9,22 @@ function setup(value = '') {
     const listeners: Record<string, (event: any) => void> = {};
     const input = {
         value, placeholder: '', style: { visibility: '' },
-        focus: () => calls.push('focus'), select: () => calls.push('select'),
+        tagName: 'INPUT',
+        focus: () => calls.push('focus'), select: () => calls.push('select'), blur: () => calls.push('blur'),
     };
-    const posts = Array.from({ length: 3 }, () => ({ style: { display: '' } }));
+    const page: { activeElement: unknown } = { activeElement: null };
+    const posts = Array.from({ length: 3 }, (_, i) => {
+        const link = {
+            tagName: 'A',
+            focus: () => { page.activeElement = link; calls.push(`post ${i + 1}`); },
+        };
+        return { style: { display: '' }, querySelector: () => link };
+    });
     const context = vm.createContext({
         ri: { alpha: [1, 2], alphabet: [1], beta: [1, 3], гамма: [2] },
         nb_posts: 3,
         document: {
+            get activeElement() { return page.activeElement; },
             addEventListener(type: string, listener: (event: any) => void) {
                 listeners[type] = listener;
             },
@@ -99,4 +108,31 @@ test('other keys, shortcuts and typing in editable elements do not trigger the s
     ];
     for (const event of ignored) assert.equal(press(event), false, JSON.stringify(event));
     assert.deepEqual(calls, []);
+});
+
+test('"j" and "k" move through visible posts, newest first, and stop at the ends', () => {
+    for (const [next, previous] of [['j', 'k'], ['о', 'л']]) {
+        const { context, calls, press } = setup('beta');
+        context.init_search('search');
+        for (const key of [next, next, next, previous, previous]) assert.equal(press({ key }), true);
+        assert.deepEqual(calls, ['post 3', 'post 1', 'post 3']);
+    }
+});
+
+test('letters are typed into the search, and Enter goes to the first result', () => {
+    const { context, input, calls, press } = setup('alpha');
+    context.init_search('search');
+    for (const key of ['j', 'k', '/']) assert.equal(press({ key, target: input }), false);
+    assert.equal(press({ key: 'Enter', target: input }), true);
+    assert.deepEqual(calls, ['post 2']);
+    assert.equal(press({ key: 'Enter', target: { tagName: 'A' } }), false);
+});
+
+test('Escape clears the search and shows all posts', () => {
+    const { context, input, visible, press } = setup('beta');
+    context.init_search('search');
+    assert.equal(press({ key: 'Escape' }), true);
+    assert.equal(input.value, '');
+    assert.deepEqual(visible(), [1, 2, 3]);
+    assert.equal(press({ key: 'Escape' }), false);
 });

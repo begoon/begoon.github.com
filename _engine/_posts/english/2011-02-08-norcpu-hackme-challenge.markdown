@@ -3,6 +3,7 @@ layout: post
 title: "NORCPU hackme challenge"
 language: english
 date: 2011-02-08 00:00
+translation: 2011-02-08-norcpu-hack-me-challenge
 comments: true
 blogspot: http://meta-coding.blogspot.com/2011/02/norcpu-hackme-challenge.html
 categories: 
