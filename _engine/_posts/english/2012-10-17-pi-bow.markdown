@@ -13,7 +13,7 @@ I [tweeted][begoon] recently about a cool case for Raspberry Pi called
 [Pibow][] from Maplin. Alas, despite of my moaning about costliness of this device I have bought it.
 
 [begoon]: https://twitter.com/begoon
-[Pibow]: http://www.maplin.co.uk/pibow-colour-raspberry-pi-case-652812
+[Pibow]: https://web.archive.org/web/20131013110512/http://www.maplin.co.uk/pibow-colour-raspberry-pi-case-652812
 
 How cool is that? Let's check it out. It has arrived:
 
@@ -81,4 +81,4 @@ Before my RPi's "case" from [SK Pang][] looked like this:
 Incredibly useful device if you need access to GPIO, but as a "normal" case
 Pibow is unbeatable.
 
-[SK Pang]: http://www.skpang.co.uk/catalog/starter-kita-for-raspberry-pi-pi-not-include-p-1070.html
+[SK Pang]: https://web.archive.org/web/20130106181951/http://www.skpang.co.uk/catalog/starter-kita-for-raspberry-pi-pi-not-include-p-1070.html

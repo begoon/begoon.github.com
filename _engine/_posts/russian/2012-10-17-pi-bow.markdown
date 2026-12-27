@@ -14,7 +14,7 @@ categories:
 несмотря я свое собственно нытье про дороговизну этого корпуса, купил его.
 
 [begoon]: https://twitter.com/begoon
-[Pibow]: http://www.maplin.co.uk/pibow-colour-raspberry-pi-case-652812
+[Pibow]: https://web.archive.org/web/20131013110512/http://www.maplin.co.uk/pibow-colour-raspberry-pi-case-652812
 
 Хотите оценить прикольность девайса?
 
@@ -84,4 +84,4 @@ categories:
 Офигительно удобная штука, когда нужно иметь быстрый доступ к порту
 общего назначения (GPIO), но Pibow бескомпромиссен как обычный корпус.
 
-[SK Pang]: http://www.skpang.co.uk/catalog/starter-kita-for-raspberry-pi-pi-not-include-p-1070.html
+[SK Pang]: https://web.archive.org/web/20130106181951/http://www.skpang.co.uk/catalog/starter-kita-for-raspberry-pi-pi-not-include-p-1070.html
